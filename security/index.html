@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="DATACOMSAT Security Policy / Politique de sécurité — coordinated vulnerability disclosure, safe harbour, engineering and infrastructure posture. DATACOMSAT. All Rights Reserved.">
+<title>Security Policy · Politique de sécurité — DATACOMSAT</title>
+<link rel="canonical" href="https://datacomsat.com/security/">
+<meta name="theme-color" content="#090b0f">
+<style>
+  :root{
+    --ink:#090b0f; --ink2:#12161d; --gold:#d6b26a; --gold2:#ecc46e;
+    --text:#1d222b; --muted:#555d6b; --line:#e3e0d8; --paper:#fbfaf7; --card:#ffffff;
+    --ok:#1f6b4a; --okbg:#eef6f1;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:76px}
+  body{margin:0; background:var(--paper); color:var(--text);
+    font-family:Manrope, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased}
+  a{color:#7a5a17}
+  .top{background:linear-gradient(180deg,#11141a,#090b0f); color:#f6f5f0; border-bottom:3px solid var(--gold)}
+  .top .wrap{max-width:980px; margin:0 auto; padding:34px 24px 30px; display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap}
+  .brand{font-family:Cinzel, "Times New Roman", serif; letter-spacing:.22em; font-size:30px; color:#f6f5f0; margin:0}
+  .brand small{display:block; font-family:Jost, Manrope, sans-serif; letter-spacing:.34em; font-size:12px; color:var(--gold2); margin-top:6px}
+  h1{font-family:Jost, Manrope, sans-serif; font-weight:500; font-size:34px; line-height:1.2; margin:22px 0 4px; color:#fff}
+  .sub{color:#c9c4b8; margin:0; font-size:16px}
+  nav.langs{position:sticky; top:0; z-index:10; background:rgba(251,250,247,.96); backdrop-filter:blur(6px); border-bottom:1px solid var(--line)}
+  nav.langs .wrap{max-width:980px; margin:0 auto; padding:10px 24px; display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+  nav.langs span{color:var(--muted); font-size:14px; margin-right:4px}
+  .btn{display:inline-block; padding:6px 16px; border:1px solid #c9b98f; border-radius:999px; text-decoration:none; color:#3a2f12; background:#fff; font-size:15px; font-weight:600}
+  .btn:hover,.btn:focus{background:#f3ead3}
+  main{max-width:980px; margin:0 auto; padding:28px 24px 40px}
+  .meta{display:flex; gap:10px 28px; flex-wrap:wrap; color:var(--muted); font-size:15px; margin:0 0 22px}
+  .summary{background:var(--okbg); border:1px solid #cfe3d7; border-left:5px solid var(--ok); border-radius:10px; padding:18px 22px; margin:0 0 30px}
+  .summary h2{margin:0 0 10px; font-size:20px; color:var(--ok)}
+  .summary ul{margin:0; padding-left:22px; columns:2; column-gap:36px}
+  .summary li{break-inside:avoid; margin:3px 0}
+  section.lang{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:30px 38px 34px; margin:0 0 34px; box-shadow:0 1px 2px rgba(0,0,0,.03)}
+  section.lang > h2{font-family:Jost, Manrope, sans-serif; font-weight:500; font-size:30px; margin:0 0 6px; padding-bottom:12px; border-bottom:2px solid var(--gold)}
+  .langtag{display:inline-block; font-size:13px; letter-spacing:.14em; color:#7a5a17; font-weight:700; margin-bottom:4px}
+  h3{font-size:20px; margin:28px 0 8px; color:#11141a}
+  h3 .n{color:#9a7a2e; margin-right:8px; font-variant-numeric:tabular-nums}
+  p{margin:8px 0}
+  ul{margin:8px 0; padding-left:24px}
+  li{margin:4px 0}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:15.5px}
+  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  th{background:#f6f2e8; font-weight:700}
+  .toc{font-size:15px; color:var(--muted)}
+  .toc a{margin-right:2px}
+  code{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.92em; background:#f3f1ea; padding:1px 5px; border-radius:4px}
+  footer{background:var(--ink); color:#c9c4b8; border-top:3px solid var(--gold)}
+  footer .wrap{max-width:980px; margin:0 auto; padding:22px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-size:15px}
+  footer
+  footer
+  @media (max-width:720px){
+    body{font-size:16px}
+    .brand{font-size:24px}
+    h1{font-size:27px}
+    .summary ul{columns:1}
+    section.lang{padding:22px 18px 26px}
+    table, thead, tbody, tr, th, td{display:block}
+    thead{display:none}
+    td{border:none; padding:4px 0}
+    tr{border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin-bottom:10px}
+  }
+  @media print{
+    nav.langs{display:none}
+    section.lang{box-shadow:none; break-inside:auto}
+    .top, footer{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  }
+
+  .status{display:inline-block; font-size:13px; font-weight:700; letter-spacing:.04em; padding:1px 9px; border-radius:999px; white-space:nowrap}
+  .s-ok{background:var(--okbg); color:var(--ok); border:1px solid #cfe3d7}
+  .s-part{background:#fbf3df; color:#6b4e0e; border:1px solid #e6d3a3}
+  .note{background:#f6f2e8; border-left:4px solid var(--gold); border-radius:8px; padding:12px 16px; margin:12px 0}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div>
+      <p class="brand">DATACOMSAT<small>SOFTWARE &amp; SYSTEMS LAB</small></p>
+      <h1>Security Policy · Politique de sécurité</h1>
+      <p class="sub">Coordinated vulnerability disclosure &amp; engineering posture · Divulgation coordonnée des vulnérabilités et posture d’ingénierie</p>
+    </div>
+    
+  </div>
+</header>
+
+<nav class="langs" aria-label="Language / Langue">
+  <div class="wrap">
+    <span>Language / Langue :</span>
+    <a class="btn" href="#en" lang="en">English</a>
+    <a class="btn" href="#fr" lang="fr">Français</a>
+    <a class="btn" href="/privacy/">Privacy Policy · Confidentialité</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ======================= ENGLISH ======================= -->
+<section class="lang" id="en" lang="en">
+  <div class="langtag">ENGLISH</div>
+  <h2>Security Policy &amp; Coordinated Vulnerability Disclosure</h2>
+  <p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 27 December 2026</span></p>
+
+  <div class="summary">
+    <h2>In short</h2>
+    <ul>
+      <li>Report vulnerabilities privately to <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
+      <li>Machine-readable contact: <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
+      <li>Acknowledgement target: 7 days</li>
+      <li>Good-faith research is welcome and will not be pursued</li>
+      <li>No denial of service, no destructive testing, no social engineering</li>
+      <li>Offline-first applications, no third-party trackers</li>
+    </ul>
+  </div>
+
+  <p class="toc"><strong>Contents:</strong>
+    <a href="#en-1">1. Reporting a vulnerability</a> · <a href="#en-2">2. Response targets</a> ·
+    <a href="#en-3">3. Scope</a> · <a href="#en-4">4. Safe harbour</a> ·
+    <a href="#en-5">5. Engineering &amp; infrastructure posture</a> · <a href="#en-6">6. What we do not claim</a> ·
+    <a href="#en-7">7. Changes</a> · <a href="#en-8">8. Contact</a>
+  </p>
+
+  <h3 id="en-1"><span class="n">1.</span>Reporting a vulnerability</h3>
+  <p>Please report suspected vulnerabilities <strong>privately</strong>. Do not open a public issue, pull request or social-media post before a fix is available.</p>
+  <ul>
+    <li><strong>E-mail:</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (preferred languages: French, English).</li>
+    <li><strong>GitHub:</strong> on the affected public repository of the <a href="https://github.com/DATACOMSAT">DATACOMSAT organisation</a>, use <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), where enabled. Each repository’s <code>SECURITY.md</code> states the channel for that project.</li>
+    <li><strong>Machine-readable:</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
+  </ul>
+  <p>Please include, where possible: the affected product, page or repository and version or commit; the type of issue; clear reproduction steps or a minimal proof of concept; the potential impact; and whether you wish to be credited.</p>
+  <p>Please do not include personal data of third parties in a report. If you encounter such data, stop, do not store or share it, and tell us where it was exposed.</p>
+
+  <h3 id="en-2"><span class="n">2.</span>Response targets</h3>
+  <p>These are targets, not contractual commitments. We keep reporters informed when a step takes longer.</p>
+  <table>
+    <thead><tr><th>Step</th><th>Target</th></tr></thead>
+    <tbody>
+      <tr><td>Acknowledgement of receipt</td><td>7 days</td></tr>
+      <tr><td>Initial assessment and severity triage</td><td>14 days</td></tr>
+      <tr><td>Fix or mitigation plan</td><td>90 days, depending on severity and complexity</td></tr>
+      <tr><td>Coordinated public disclosure</td><td>After the fix is available; earlier only by mutual agreement</td></tr>
+    </tbody>
+  </table>
+  <p>We credit reporters who wish to be credited.</p>
+
+  <h3 id="en-3"><span class="n">3.</span>Scope</h3>
+  <p><strong>In scope:</strong></p>
+  <ul>
+    <li>the website <code>https://datacomsat.com</code> and its published pages;</li>
+    <li>the public source repositories published by DATACOMSAT on GitHub;</li>
+    <li>applications distributed by DATACOMSAT.</li>
+  </ul>
+  <p><strong>Out of scope:</strong></p>
+  <ul>
+    <li>vulnerabilities in third-party platforms and providers (for example GitHub, the DNS/CDN provider or the mail provider): report them to those providers;</li>
+    <li>findings that require a device or account already compromised by the reporter;</li>
+    <li>missing security headers or best-practice notices without a demonstrated impact;</li>
+    <li>reports generated only by automated scanners, without manual verification.</li>
+  </ul>
+
+  <h3 id="en-4"><span class="n">4.</span>Safe harbour</h3>
+  <p>DATACOMSAT considers security research conducted <strong>in good faith and in accordance with this policy</strong> to be authorised, and will not initiate legal action against researchers who follow it. To stay within this safe harbour:</p>
+  <ul>
+    <li>test only systems and code listed as in scope, and only as far as needed to demonstrate the issue;</li>
+    <li>do not degrade or interrupt services: <strong>no denial-of-service or stress testing</strong>, no automated high-volume scanning;</li>
+    <li>no destructive testing: do not modify, delete or corrupt data, configuration or content;</li>
+    <li>do not access, copy or retain data that is not yours; stop at proof of existence;</li>
+    <li><strong>no social engineering</strong>, phishing or physical attacks against people;</li>
+    <li>do not use a finding for purposes other than reporting it, and do not disclose it publicly before coordinated disclosure;</li>
+    <li>comply with applicable law.</li>
+  </ul>
+  <p>If you are unsure whether a planned test is allowed, ask <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> first.</p>
+
+  <h3 id="en-5"><span class="n">5.</span>Engineering &amp; infrastructure posture</h3>
+  <p>The table lists controls and their status as observed on <strong>27 December 2026</strong> by public checks (HTTPS response headers, TLS handshake, public DNS). It is updated when the status changes.</p>
+  <table>
+    <thead><tr><th>Area</th><th>Control</th><th>Status (27 Dec 2026)</th></tr></thead>
+    <tbody>
+      <tr><td>Applications</td><td>Local-first / offline-first architecture: applications run on the device, without an account and without network access (see the <a href="/privacy/">Privacy Policy</a>).</td><td><span class="status s-ok">Design principle</span></td></tr>
+      <tr><td>Applications &amp; site</td><td>No third-party analytics, advertising or tracking SDK in our applications or in the source of our pages. Pages are static HTML.</td><td><span class="status s-ok">Design principle</span></td></tr>
+      <tr><td>Transport</td><td>HTTP redirected to HTTPS (<code>301</code>).</td><td><span class="status s-ok">Active</span></td></tr>
+      <tr><td>Transport</td><td>TLS 1.2 and TLS 1.3 accepted.</td><td><span class="status s-ok">Active</span></td></tr>
+      <tr><td>Transport</td><td>HSTS: <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 days, without <code>preload</code>).</td><td><span class="status s-ok">Active</span></td></tr>
+      <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Active</span></td></tr>
+      <tr><td>DNS</td><td>DNSSEC: the zone is signed (DNSKEY published), but no DS record is published at the <code>.com</code> registry, so validating resolvers cannot yet authenticate the chain.</td><td><span class="status s-part">Partial</span></td></tr>
+      <tr><td>E-mail</td><td>SPF: <code>v=spf1 include:_spf.protonmail.ch -all</code> (strict fail).</td><td><span class="status s-ok">Published</span></td></tr>
+      <tr><td>E-mail</td><td>DKIM: RSA key published on <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Published</span></td></tr>
+      <tr><td>E-mail</td><td>DMARC: <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Published</span></td></tr>
+      <tr><td>Open-source showcase</td><td>Showcase tools are designed with zero external runtime dependencies (standard library only), automated tests, Semantic Versioning and contributions signed off under the Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Design principle</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3 id="en-6"><span class="n">6.</span>What we do not claim</h3>
+  <ul>
+    <li>No independent third-party security audit or certification is claimed for this website or our applications.</li>
+    <li>Static checks and automated tests reduce risk; they do not prove the absence of vulnerabilities.</li>
+    <li>A control marked “partial” is not presented as complete until the missing step is in place.</li>
+  </ul>
+
+  <h3 id="en-7"><span class="n">7.</span>Changes</h3>
+  <p>This policy may be updated. The “Last updated” date changes with each revision. The <code>Expires</code> field of <code>security.txt</code> is reviewed before it lapses.</p>
+
+  <h3 id="en-8"><span class="n">8.</span>Contact</h3>
+  <p>Security reports: <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Other questions: <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
+  <p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
+</section>
+
+
+<!-- ======================= FRANÇAIS ======================= -->
+<section class="lang" id="fr" lang="fr">
+  <div class="langtag">FRANÇAIS</div>
+  <h2>Politique de sécurité et divulgation coordonnée des vulnérabilités</h2>
+  <p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 27 décembre 2026</span></p>
+
+  <div class="summary">
+    <h2>En bref</h2>
+    <ul>
+      <li>Signalez les vulnérabilités de façon privée à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
+      <li>Contact lisible par machine : <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
+      <li>Objectif d’accusé de réception : 7 jours</li>
+      <li>La recherche de bonne foi est bienvenue et ne fera l’objet d’aucune poursuite</li>
+      <li>Pas de déni de service, pas de test destructif, pas d’ingénierie sociale</li>
+      <li>Applications « offline-first », sans traceur tiers</li>
+    </ul>
+  </div>
+
+  <p class="toc"><strong>Sommaire :</strong>
+    <a href="#fr-1">1. Signaler une vulnérabilité</a> · <a href="#fr-2">2. Délais de réponse visés</a> ·
+    <a href="#fr-3">3. Périmètre</a> · <a href="#fr-4">4. Clause de protection (« safe harbour »)</a> ·
+    <a href="#fr-5">5. Posture d’ingénierie et d’infrastructure</a> · <a href="#fr-6">6. Ce que nous n’affirmons pas</a> ·
+    <a href="#fr-7">7. Modifications</a> · <a href="#fr-8">8. Contact</a>
+  </p>
+
+  <h3 id="fr-1"><span class="n">1.</span>Signaler une vulnérabilité</h3>
+  <p>Merci de signaler les vulnérabilités suspectées de façon <strong>privée</strong>. N’ouvrez pas d’issue publique, de pull request ou de publication sur les réseaux sociaux avant qu’un correctif soit disponible.</p>
+  <ul>
+    <li><strong>E-mail :</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (langues préférées : français, anglais).</li>
+    <li><strong>GitHub :</strong> sur le dépôt public concerné de l’<a href="https://github.com/DATACOMSAT">organisation DATACOMSAT</a>, utilisez <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), lorsqu’il est activé. Le fichier <code>SECURITY.md</code> de chaque dépôt précise le canal propre au projet.</li>
+    <li><strong>Lisible par machine :</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
+  </ul>
+  <p>Indiquez si possible : le produit, la page ou le dépôt concerné et la version ou le commit ; le type de problème ; des étapes de reproduction claires ou une preuve de concept minimale ; l’impact potentiel ; et si vous souhaitez être crédité.</p>
+  <p>N’incluez pas de données personnelles de tiers dans un signalement. Si vous rencontrez de telles données, arrêtez-vous, ne les conservez pas, ne les partagez pas, et indiquez-nous où elles étaient exposées.</p>
+
+  <h3 id="fr-2"><span class="n">2.</span>Délais de réponse visés</h3>
+  <p>Il s’agit d’objectifs, non d’engagements contractuels. Nous tenons les personnes à l’origine d’un signalement informées lorsqu’une étape prend plus de temps.</p>
+  <table>
+    <thead><tr><th>Étape</th><th>Objectif</th></tr></thead>
+    <tbody>
+      <tr><td>Accusé de réception</td><td>7 jours</td></tr>
+      <tr><td>Première évaluation et qualification de la gravité</td><td>14 jours</td></tr>
+      <tr><td>Correctif ou plan de mitigation</td><td>90 jours, selon la gravité et la complexité</td></tr>
+      <tr><td>Divulgation publique coordonnée</td><td>Après disponibilité du correctif ; plus tôt uniquement d’un commun accord</td></tr>
+    </tbody>
+  </table>
+  <p>Nous créditons les personnes qui le souhaitent.</p>
+
+  <h3 id="fr-3"><span class="n">3.</span>Périmètre</h3>
+  <p><strong>Dans le périmètre :</strong></p>
+  <ul>
+    <li>le site <code>https://datacomsat.com</code> et ses pages publiées ;</li>
+    <li>les dépôts de code publics publiés par DATACOMSAT sur GitHub ;</li>
+    <li>les applications distribuées par DATACOMSAT.</li>
+  </ul>
+  <p><strong>Hors périmètre :</strong></p>
+  <ul>
+    <li>les vulnérabilités des plateformes et prestataires tiers (par exemple GitHub, le fournisseur DNS/CDN ou le fournisseur de messagerie) : signalez-les à ces prestataires ;</li>
+    <li>les constats qui nécessitent un appareil ou un compte déjà compromis par la personne qui teste ;</li>
+    <li>l’absence d’en-têtes de sécurité ou les remarques de bonnes pratiques sans impact démontré ;</li>
+    <li>les signalements issus uniquement d’outils automatisés, sans vérification manuelle.</li>
+  </ul>
+
+  <h3 id="fr-4"><span class="n">4.</span>Clause de protection (« safe harbour »)</h3>
+  <p>DATACOMSAT considère comme autorisée la recherche en sécurité menée <strong>de bonne foi et conformément à cette politique</strong>, et n’engagera pas de procédure contre les chercheurs qui la respectent. Pour rester dans ce cadre :</p>
+  <ul>
+    <li>testez uniquement les systèmes et le code listés dans le périmètre, et seulement autant que nécessaire pour démontrer le problème ;</li>
+    <li>ne dégradez ni n’interrompez les services : <strong>aucun déni de service ni test de charge</strong>, aucun scan automatisé à fort volume ;</li>
+    <li>aucun test destructif : ne modifiez, ne supprimez ni n’altérez de données, de configuration ou de contenu ;</li>
+    <li>n’accédez pas à des données qui ne vous appartiennent pas, ne les copiez pas et ne les conservez pas ; arrêtez-vous à la preuve d’existence ;</li>
+    <li><strong>aucune ingénierie sociale</strong>, aucun hameçonnage ni aucune attaque physique contre des personnes ;</li>
+    <li>n’utilisez pas une vulnérabilité à d’autres fins que son signalement, et ne la divulguez pas publiquement avant la divulgation coordonnée ;</li>
+    <li>respectez la loi applicable.</li>
+  </ul>
+  <p>En cas de doute sur un test envisagé, demandez d’abord à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>.</p>
+
+  <h3 id="fr-5"><span class="n">5.</span>Posture d’ingénierie et d’infrastructure</h3>
+  <p>Le tableau liste les mesures et leur état observé le <strong>27 décembre 2026</strong> par des vérifications publiques (en-têtes de réponse HTTPS, négociation TLS, DNS public). Il est mis à jour lorsque l’état change.</p>
+  <table>
+    <thead><tr><th>Domaine</th><th>Mesure</th><th>État (27 déc. 2026)</th></tr></thead>
+    <tbody>
+      <tr><td>Applications</td><td>Architecture « local-first » / « offline-first » : les applications fonctionnent sur l’appareil, sans compte et sans accès réseau (voir la <a href="/privacy/">politique de confidentialité</a>).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+      <tr><td>Applications et site</td><td>Aucun SDK tiers d’analyse, de publicité ou de pistage dans nos applications ni dans le code source de nos pages. Les pages sont en HTML statique.</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+      <tr><td>Transport</td><td>Redirection de HTTP vers HTTPS (<code>301</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
+      <tr><td>Transport</td><td>TLS 1.2 et TLS 1.3 acceptés.</td><td><span class="status s-ok">Actif</span></td></tr>
+      <tr><td>Transport</td><td>HSTS : <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 jours, sans <code>preload</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
+      <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Actif</span></td></tr>
+      <tr><td>DNS</td><td>DNSSEC : la zone est signée (DNSKEY publiée), mais aucun enregistrement DS n’est publié auprès du registre <code>.com</code> ; les résolveurs validants ne peuvent donc pas encore authentifier la chaîne.</td><td><span class="status s-part">Partiel</span></td></tr>
+      <tr><td>E-mail</td><td>SPF : <code>v=spf1 include:_spf.protonmail.ch -all</code> (échec strict).</td><td><span class="status s-ok">Publié</span></td></tr>
+      <tr><td>E-mail</td><td>DKIM : clé RSA publiée sur <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
+      <tr><td>E-mail</td><td>DMARC : <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
+      <tr><td>Vitrine open source</td><td>Les outils vitrines sont conçus sans dépendance externe à l’exécution (bibliothèque standard uniquement), avec tests automatisés, versionnement sémantique (SemVer) et contributions signées selon le Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3 id="fr-6"><span class="n">6.</span>Ce que nous n’affirmons pas</h3>
+  <ul>
+    <li>Aucun audit de sécurité ni aucune certification par un tiers indépendant n’est revendiqué pour ce site ou nos applications.</li>
+    <li>Les vérifications statiques et les tests automatisés réduisent le risque ; ils ne prouvent pas l’absence de vulnérabilités.</li>
+    <li>Une mesure marquée « partiel » n’est pas présentée comme complète tant que l’étape manquante n’est pas en place.</li>
+  </ul>
+
+  <h3 id="fr-7"><span class="n">7.</span>Modifications</h3>
+  <p>Cette politique peut être mise à jour. La date de « Dernière mise à jour » change à chaque révision. Le champ <code>Expires</code> de <code>security.txt</code> est revu avant son expiration.</p>
+
+  <h3 id="fr-8"><span class="n">8.</span>Contact</h3>
+  <p>Signalements de sécurité : <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Autres questions : <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
+  <p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>DATACOMSAT · Security Policy / Politique de sécurité · <a href="/" style="color:#ecc46e">Home / Accueil</a> · <a href="#en" style="color:#ecc46e">English</a> · <a href="#fr" style="color:#ecc46e">Français</a></span>
+    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span><img src="data:image/png;base64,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" alt="Signature DATACOMSAT"></span>
+  </div>
+</footer>
+
+</body>
+</html>
