@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="DATACOMSAT — Software &amp; Systems Lab. Offline-first Android apps and inclusive educational tools. Privacy by design, accessibility, tested builds. DATACOMSAT. All Rights Reserved.">
+<meta name="theme-color" content="#090b0f">
+<title>DATACOMSAT — Software &amp; Systems Lab</title>
+<link rel="canonical" href="https://datacomsat.github.io/">
+<style>
+  :root{
+    --ink:#090b0f; --ink2:#11141a; --panel:#12161d; --gold:#d6b26a; --gold2:#ecc46e;
+    --text:#f3f1ea; --muted:#b7b1a4; --line:#2a2f38;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0; padding:0}
+  body{
+    min-height:100vh; color:var(--text);
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(214,178,106,.10), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(214,178,106,.06), transparent 55%),
+      var(--ink);
+    font-family:"Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;
+    display:flex; flex-direction:column;
+  }
+  a{color:var(--gold2)}
+  .wrap{width:min(980px, calc(100% - 40px)); margin:0 auto}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex; justify-content:space-between; align-items:center; gap:20px; padding:28px 0 22px; flex-wrap:wrap}
+  .brand{margin:0; letter-spacing:.28em; font-weight:500; font-size:28px; font-family:Georgia, "Times New Roman", serif}
+  .brand small{display:block; letter-spacing:.28em; font-size:12px; color:var(--gold2); margin-top:8px; font-family:"Segoe UI", Roboto, Arial, sans-serif}
+  main{flex:1; padding:56px 0 48px}
+  .kicker{color:var(--gold); letter-spacing:.18em; font-size:13px; font-weight:600; text-transform:uppercase; margin:0 0 14px}
+  h1{font-family:Georgia, "Times New Roman", serif; font-weight:500; font-size:clamp(32px, 5vw, 52px); line-height:1.15; margin:0 0 18px; letter-spacing:.01em}
+  .lead{max-width:680px; color:#ddd8cc; font-size:19px; margin:0 0 28px}
+  .facts{display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; margin:0 0 40px; padding:0; list-style:none}
+  .facts li{background:var(--panel); border:1px solid var(--line); border-top:2px solid var(--gold); border-radius:12px; padding:16px 18px}
+  .facts strong{display:block; color:var(--gold2); font-size:15px; letter-spacing:.04em; margin-bottom:6px}
+  .facts span{color:var(--muted); font-size:15px}
+  h2{font-size:15px; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); font-weight:600; margin:0 0 14px}
+  .links{display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin:0; padding:0; list-style:none}
+  .links a{
+    display:flex; justify-content:space-between; align-items:center; gap:12px;
+    text-decoration:none; color:var(--text);
+    background:linear-gradient(180deg, #151a22, #10141b);
+    border:1px solid #2c313b; border-radius:12px; padding:16px 18px;
+  }
+  .links a:hover, .links a:focus{border-color:var(--gold); outline:none}
+  .links .label{font-weight:600}
+  .links .hint{color:var(--muted); font-size:14px}
+  .links .arrow{color:var(--gold2)}
+  footer{border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 0}
+  footer
+  @media (max-width:720px){
+    .brand{font-size:22px; letter-spacing:.18em}
+    .facts, .links{grid-template-columns:1fr}
+    main{padding:36px 0 32px}
+    .lead{font-size:17px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand">DATACOMSAT<small>SOFTWARE &amp; SYSTEMS LAB · DATACOMSAT</small></p>
+    
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="kicker">Independent studio</p>
+    <h1>Offline-first software and inclusive educational tools.</h1>
+    <p class="lead">DATACOMSAT designs Android applications that run locally on the device: privacy by design, accessibility, and tested builds. Clear facts, documented work, no unnecessary data collection.</p>
+    <ul class="facts">
+      <li><strong>Offline-first</strong><span>Applications operate on the device, without an account and without network access.</span></li>
+      <li><strong>Privacy by design</strong><span>No personal data collected. Settings and progress stay on the device.</span></li>
+      <li><strong>Accessibility</strong><span>Inclusive educational tools, built for a wide range of ages and needs.</span></li>
+    </ul>
+    <h2>Official links</h2>
+    <ul class="links">
+      <li><a href="https://github.com/DATACOMSAT"><span><span class="label">GitHub</span><br><span class="hint">github.com/DATACOMSAT</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase"><span><span class="label">Kimoop Lab</span><br><span class="hint">Public showcase repository</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://www.linkedin.com/showcase/datacomsat"><span><span class="label">LinkedIn</span><br><span class="hint">DATACOMSAT showcase page</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://x.com/DATACOMSAT"><span><span class="label">X</span><br><span class="hint">@DATACOMSAT</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="/privacy/"><span><span class="label">Privacy Policy</span><br><span class="hint">English · Français — Google Play</span></span><span class="arrow" aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>DATACOMSAT · Software &amp; Systems Lab</span>
+    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
+  </div>
+</footer>
+</body>
+</html>
