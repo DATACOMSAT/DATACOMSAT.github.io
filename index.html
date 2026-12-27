@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="google" content="notranslate">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="DATACOMSAT — Independent Defensive &amp; Local-First Software Studio. Autonomous, portable software with zero data collection, zero telemetry and zero unintended residue, designed for existing and legacy IT systems. DATACOMSAT. All Rights Reserved.">
 <meta name="theme-color" content="#f7f5f0">
@@ -204,6 +205,39 @@
     .figure-hero .frame, .figure-band .frame{aspect-ratio:16/9}
   }
   @media print{.reveal{opacity:1 !important; transform:none !important}}
+  /* Product preview video */
+  .preview{margin:4px 0 18px}
+  .preview video{display:block; width:100%; height:auto; aspect-ratio:16/9; background:#0b1420; border:1px solid var(--line2)}
+  .preview figcaption{margin:8px 0 0; font-size:13.5px; color:var(--muted)}
+
+  /* SI / AI nuance */
+  .nuance{margin:22px 0 0; border-left:3px solid var(--accent); padding:2px 0 2px 18px; max-width:68ch}
+  .nuance p{margin:8px 0; color:var(--ink2); font-size:16px; line-height:1.6}
+  .nuance strong{color:var(--ink)}
+
+  /* Static zero-collection contact form */
+  .cform{margin-top:20px; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent); padding:28px 28px 26px}
+  .cform-title{font-family:var(--serif); font-weight:400; font-size:24px; margin:0 0 8px; color:var(--ink)}
+  .cform-note{margin:0 0 20px; color:var(--ink2); font-size:15px; max-width:80ch}
+  .cform .frow{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 20px}
+  .cform .field{margin:0 0 16px; min-width:0}
+  .cform label{display:block; font-size:14px; font-weight:600; color:var(--ink2); margin:0 0 6px}
+  .cform .opt{font-weight:400; color:var(--muted)}
+  .cform input, .cform select, .cform textarea{width:100%; font:inherit; font-size:16px; color:var(--ink); background:#fff; border:1px solid var(--line2); border-radius:4px; padding:9px 12px}
+  .cform textarea{resize:vertical; min-height:120px}
+  .cform input:focus, .cform select:focus, .cform textarea:focus{border-color:var(--accent)}
+  .cform-actions{display:flex; align-items:center; gap:12px 14px; flex-wrap:wrap; margin-top:4px}
+  .btn{appearance:none; font:600 15px var(--sans); padding:10px 18px; border-radius:4px; border:1px solid var(--accent); background:var(--card); color:var(--accent); cursor:pointer}
+  .btn:hover{background:var(--paper2)}
+  .btn-primary{background:var(--accent); color:#fff}
+  .btn-primary:hover{background:var(--accent2)}
+  .cform-status{font-size:14.5px; color:var(--ok); font-weight:600}
+  .cform-status.warn{color:var(--part)}
+  @media (max-width:720px){
+    .cform{padding:22px 20px}
+    .cform .frow{grid-template-columns:1fr}
+    .btn{width:100%}
+  }
 </style>
 </head>
 <body>
@@ -246,6 +280,10 @@
         <span class="en">Our engines are <strong>100&nbsp;% proprietary</strong> (<em>All Rights Reserved</em>). We carry no server-burn dependency, and we put verifiable deliverables ahead of hype.</span>
         <span class="fr" lang="fr">Nos moteurs sont <strong>100&nbsp;% propriétaires</strong> (<em>All Rights Reserved</em>). Nous n’avons aucune dépendance à des dépenses serveur récurrentes, et nous plaçons les livrables vérifiables avant les effets d’annonce.</span>
       </p>
+      <div class="nuance" aria-label="IT systems and artificial intelligence / Systèmes d’information et intelligence artificielle">
+        <p><strong><span class="en">IT systems (IS)</span><span class="fr" lang="fr">Systèmes d’information (SI)</span></strong> <span class="en">— our primary field: existing environments that are often legacy, heterogeneous and undocumented. Our local-first tools are designed to integrate into them without disruption, paired with controlled encrypted backups and optional cloud continuity, chosen by the client.</span><span class="fr" lang="fr">— notre terrain principal : des environnements existants souvent hérités, hétérogènes et non documentés. Nos outils local-first sont conçus pour s’y intégrer sans rien perturber, associés à des sauvegardes chiffrées maîtrisées et à une continuité cloud optionnelle, choisie par le client.</span></p>
+        <p><strong><span class="en">Artificial intelligence (AI)</span><span class="fr" lang="fr">Intelligence artificielle (IA)</span></strong> <span class="en">— a constructive, lucid posture: we support serious AI adoption through engineering rigour, local data sovereignty and capital efficiency, without hype and without forced cloud lock-in.</span><span class="fr" lang="fr">— une posture constructive et lucide : nous soutenons une adoption sérieuse de l’IA par la rigueur d’ingénierie, la souveraineté locale des données et l’efficacité du capital, sans effet de mode ni verrouillage cloud subi.</span></p>
+      </div>
       <p class="attrib">DATACOMSAT</p>
     </div>
     <aside class="facts" aria-label="Key facts / Faits clés">
@@ -287,8 +325,8 @@
         <h2 class="title" id="h-pillars"><span class="en">Founding principles</span><span class="fr" lang="fr">Principes fondateurs</span></h2>
       </div>
       <p class="sec-intro">
-        <span class="en">Four commitments that shape every DATACOMSAT tool, from design to delivery.</span>
-        <span class="fr" lang="fr">Quatre engagements qui structurent chaque outil DATACOMSAT, de la conception à la livraison.</span>
+        <span class="en">Four commitments that shape every DATACOMSAT tool, from design to delivery. They apply first to existing IT systems (IS), and they also define how we approach artificial intelligence (AI): data kept local, no forced dependency, verifiable results.</span>
+        <span class="fr" lang="fr">Quatre engagements qui structurent chaque outil DATACOMSAT, de la conception à la livraison. Ils s’appliquent d’abord aux systèmes d’information (SI) existants, et définissent aussi notre approche de l’intelligence artificielle (IA) : données conservées en local, aucune dépendance subie, résultats vérifiables.</span>
       </p>
     </div>
     <ul class="cards">
@@ -338,6 +376,10 @@
           <span class="badge b-pub"><span class="en">Published</span><span class="fr" lang="fr">Publié</span></span>
         </header>
         <p class="kind"><span class="en">Freeware · Binary-only distribution · Windows &amp; Linux</span><span class="fr" lang="fr">Freeware · Distribution en binaires uniquement · Windows et Linux</span></p>
+        <figure class="preview">
+          <video controls preload="metadata" playsinline poster="assets/verifynet-poster.webp" width="960" height="540" aria-label="VerifyNet product preview / Aperçu produit VerifyNet"><source src="assets/verifynet-preview.mp4" type="video/mp4"></video>
+          <figcaption><span class="en">Self-hosted 50 s product preview — zero external tracker, loads only on play.</span><span class="fr" lang="fr">Aperçu produit auto-hébergé (50 s) — zéro traceur externe, chargé uniquement au clic.</span></figcaption>
+        </figure>
         <ul>
           <li><span class="en">Local, read-only network and security-posture diagnostics; the interface is served on <code>127.0.0.1</code> only.</span><span class="fr" lang="fr">Diagnostic local et en lecture seule du réseau et de la posture de sécurité ; l’interface est servie uniquement sur <code>127.0.0.1</code>.</span></li>
           <li><span class="en">5 verified Windows/Linux release artifacts with <code>SHA256SUMS.txt</code>.</span><span class="fr" lang="fr">5 artefacts de version Windows/Linux vérifiés, accompagnés de <code>SHA256SUMS.txt</code>.</span></li>
@@ -501,6 +543,42 @@
         <p><span class="en">Private reports of suspected vulnerabilities. Acknowledgement target: 7 days. See the <a href="/security/">Security Policy</a>.</span><span class="fr" lang="fr">Signalements privés de vulnérabilités suspectées. Objectif d’accusé de réception : 7 jours. Voir la <a href="/security/">politique de sécurité</a>.</span></p>
       </div>
     </div>
+
+    <div class="cform" id="contact-form">
+      <h3 class="cform-title"><span class="en">Prepare a structured message</span><span class="fr" lang="fr">Préparer un message structuré</span></h3>
+      <p class="cform-note" id="cf-note"><span class="en">Zero server collection: nothing is stored or transmitted by this website. The form prepares a structured email locally in your browser.</span><span class="fr" lang="fr">Zéro collecte serveur : aucune donnée n’est stockée ni transmise par ce site. Le formulaire prépare un e-mail structuré localement dans votre navigateur.</span></p>
+      <form id="cf" aria-describedby="cf-note" autocomplete="off" novalidate>
+        <div class="frow">
+          <div class="field">
+            <label for="cf-topic"><span class="en">Category / Topic</span><span class="fr" lang="fr">Catégorie / Sujet</span></label>
+            <select id="cf-topic" name="topic">
+              <option value="institutional" data-en="Institutional / Government" data-fr="Institution / Gouvernement">Institutional / Government</option>
+              <option value="finance" data-en="Private Bank / Sovereign / Investment Fund" data-fr="Banque privée / Fonds souverain / Fonds d’investissement">Private Bank / Sovereign / Investment Fund</option>
+              <option value="product" data-en="Product / VerifyNet" data-fr="Produit / VerifyNet">Product / VerifyNet</option>
+              <option value="partnership" data-en="Partnership / General" data-fr="Partenariat / Général">Partnership / General</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-org"><span class="en">Organization / Role <span class="opt">(optional)</span></span><span class="fr" lang="fr">Organisation / Fonction <span class="opt">(facultatif)</span></span></label>
+            <input type="text" id="cf-org" name="organization" maxlength="160">
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-subject"><span class="en">Subject</span><span class="fr" lang="fr">Objet</span></label>
+          <input type="text" id="cf-subject" name="subject" maxlength="200">
+        </div>
+        <div class="field">
+          <label for="cf-message"><span class="en">Message</span><span class="fr" lang="fr">Message</span></label>
+          <textarea id="cf-message" name="message" rows="6" maxlength="4000"></textarea>
+        </div>
+        <div class="cform-actions">
+          <button type="button" class="btn btn-primary" id="cf-open"><span class="en">Open in email client</span><span class="fr" lang="fr">Ouvrir dans ma messagerie</span></button>
+          <button type="button" class="btn" id="cf-copy"><span class="en">Copy structured message</span><span class="fr" lang="fr">Copier le message structuré</span></button>
+          <span class="cform-status" id="cf-status" role="status" aria-live="polite"></span>
+        </div>
+        <noscript><p class="cform-note"><span class="en">Without JavaScript, please write directly to <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</span><span class="fr" lang="fr">Sans JavaScript, écrivez directement à <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</span></p></noscript>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -578,6 +656,90 @@
   }
 
   window.addEventListener("hashchange", function(){ if (location.hash === "#fr") apply("fr"); });
+  // Static zero-collection contact form: builds a structured e-mail locally; nothing is sent or stored by the site.
+  (function(){
+    var form = document.getElementById("cf");
+    if (!form) return;
+    var topic = document.getElementById("cf-topic");
+    var org = document.getElementById("cf-org");
+    var subject = document.getElementById("cf-subject");
+    var message = document.getElementById("cf-message");
+    var status = document.getElementById("cf-status");
+    var TO = "contact@datacomsat.com";
+    function lang(){ return root.lang === "fr" ? "fr" : "en"; }
+    function topicLabel(){
+      var o = topic.options[topic.selectedIndex];
+      return o ? (o.getAttribute("data-" + lang()) || o.textContent) : "";
+    }
+    function syncOptions(){
+      var l = lang();
+      for (var i = 0; i < topic.options.length; i++){
+        var t = topic.options[i].getAttribute("data-" + l);
+        if (t) topic.options[i].textContent = t;
+      }
+    }
+    function say(text, warn){
+      status.textContent = text;
+      status.className = "cform-status" + (warn ? " warn" : "");
+    }
+    function build(){
+      var fr = lang() === "fr";
+      var cat = topicLabel();
+      var subj = subject.value.trim();
+      var fullSubject = "[DATACOMSAT] " + cat + (subj ? " — " + subj : "");
+      var lines = [];
+      lines.push((fr ? "Catégorie : " : "Category: ") + cat);
+      if (org.value.trim()) lines.push((fr ? "Organisation / Fonction : " : "Organization / Role: ") + org.value.trim());
+      if (subj) lines.push((fr ? "Objet : " : "Subject: ") + subj);
+      lines.push("");
+      lines.push(message.value.trim());
+      lines.push("");
+      lines.push("--");
+      lines.push(fr ? "Message préparé via le formulaire statique de datacomsat.com (zéro collecte serveur)." : "Message prepared via the static form on datacomsat.com (zero server collection).");
+      return { subject: fullSubject, body: lines.join("\n") };
+    }
+    function mailto(){
+      var m = build();
+      return "mailto:" + TO + "?subject=" + encodeURIComponent(m.subject) + "&body=" + encodeURIComponent(m.body);
+    }
+    function structured(){
+      var m = build();
+      return "To: " + TO + "\nSubject: " + m.subject + "\n\n" + m.body;
+    }
+    function fallbackCopy(text){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch(e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    document.getElementById("cf-open").addEventListener("click", function(){
+      var uri = mailto();
+      form.setAttribute("data-last-mailto", uri);
+      say(lang() === "fr" ? "E-mail préparé localement dans votre messagerie." : "Email prepared locally in your email client.");
+      window.location.href = uri;
+    });
+    document.getElementById("cf-copy").addEventListener("click", function(){
+      var text = structured();
+      var done = function(){ say(lang() === "fr" ? "Copié" : "Copied"); };
+      var fail = function(){
+        if (fallbackCopy(text)) done();
+        else say(lang() === "fr" ? "Copie impossible : sélectionnez le texte manuellement." : "Copy unavailable: please select the text manually.", true);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, fail);
+      } else { fail(); }
+    });
+    var lb = document.querySelectorAll("[data-set-lang]");
+    for (var q = 0; q < lb.length; q++){ lb[q].addEventListener("click", function(){ window.setTimeout(syncOptions, 220); }); }
+    window.addEventListener("hashchange", function(){ window.setTimeout(syncOptions, 0); });
+    syncOptions();
+  })();
 })();
 </script>
 </body>

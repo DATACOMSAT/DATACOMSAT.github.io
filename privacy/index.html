@@ -1,101 +1,327 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
+<meta name="google" content="notranslate">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="description" content="DATACOMSAT Privacy Policy / Politique de confidentialité — Kimoop Lab and DATACOMSAT 100% offline apps. No personal data collected.">
-<title>Privacy Policy · Politique de confidentialité — DATACOMSAT</title>
+<meta name="theme-color" content="#f7f5f0">
+<title>Privacy Policy — DATACOMSAT</title>
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://datacomsat.com/privacy/">
+<noscript><style>.fr{display:revert !important} .en{display:revert !important}</style></noscript>
 <style>
   :root{
-    --ink:#090b0f; --ink2:#12161d; --gold:#d6b26a; --gold2:#ecc46e;
-    --text:#1d222b; --muted:#555d6b; --line:#e3e0d8; --paper:#fbfaf7; --card:#ffffff;
-    --ok:#1f6b4a; --okbg:#eef6f1;
+    --paper:#f7f5f0; --paper2:#f1eee6; --card:#fffefb;
+    --ink:#14202e; --ink2:#26374a; --muted:#3f4c5c;
+    --line:#d9d4c8; --line2:#c4bdad;
+    --accent:#1f4a6b; --accent2:#163a56;
+    --ok:#1d5a3c; --okbg:#e9f2ec; --part:#6b4a0c; --partbg:#f7efdc; --rd:#4a3b6b; --rdbg:#eeebf5;
+    --serif:Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+    --sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    --mono:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth; scroll-padding-top:76px}
-  body{margin:0; background:var(--paper); color:var(--text);
-    font-family:Manrope, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased}
-  a{color:#7a5a17}
-  .top{background:linear-gradient(180deg,#11141a,#090b0f); color:#f6f5f0; border-bottom:3px solid var(--gold)}
-  .top .wrap{max-width:980px; margin:0 auto; padding:34px 24px 30px; display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap}
-  .brand{font-family:Cinzel, "Times New Roman", serif; letter-spacing:.22em; font-size:30px; color:#f6f5f0; margin:0}
-  .brand small{display:block; font-family:Jost, Manrope, sans-serif; letter-spacing:.34em; font-size:12px; color:var(--gold2); margin-top:6px}
-  h1{font-family:Jost, Manrope, sans-serif; font-weight:500; font-size:34px; line-height:1.2; margin:22px 0 4px; color:#fff}
-  .sub{color:#c9c4b8; margin:0; font-size:16px}
-  nav.langs{position:sticky; top:0; z-index:10; background:rgba(251,250,247,.96); backdrop-filter:blur(6px); border-bottom:1px solid var(--line)}
-  nav.langs .wrap{max-width:980px; margin:0 auto; padding:10px 24px; display:flex; gap:10px; align-items:center; flex-wrap:wrap}
-  nav.langs span{color:var(--muted); font-size:14px; margin-right:4px}
-  .btn{display:inline-block; padding:6px 16px; border:1px solid #c9b98f; border-radius:999px; text-decoration:none; color:#3a2f12; background:#fff; font-size:15px; font-weight:600}
-  .btn:hover,.btn:focus{background:#f3ead3}
-  main{max-width:980px; margin:0 auto; padding:28px 24px 40px}
-  .meta{display:flex; gap:10px 28px; flex-wrap:wrap; color:var(--muted); font-size:15px; margin:0 0 22px}
-  .summary{background:var(--okbg); border:1px solid #cfe3d7; border-left:5px solid var(--ok); border-radius:10px; padding:18px 22px; margin:0 0 30px}
-  .summary h2{margin:0 0 10px; font-size:20px; color:var(--ok)}
-  .summary ul{margin:0; padding-left:22px; columns:2; column-gap:36px}
-  .summary li{break-inside:avoid; margin:3px 0}
-  section.lang{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:30px 38px 34px; margin:0 0 34px; box-shadow:0 1px 2px rgba(0,0,0,.03)}
-  section.lang > h2{font-family:Jost, Manrope, sans-serif; font-weight:500; font-size:30px; margin:0 0 6px; padding-bottom:12px; border-bottom:2px solid var(--gold)}
-  .langtag{display:inline-block; font-size:13px; letter-spacing:.14em; color:#7a5a17; font-weight:700; margin-bottom:4px}
-  h3{font-size:20px; margin:28px 0 8px; color:#11141a}
-  h3 .n{color:#9a7a2e; margin-right:8px; font-variant-numeric:tabular-nums}
-  p{margin:8px 0}
-  ul{margin:8px 0; padding-left:24px}
-  li{margin:4px 0}
-  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:15.5px}
-  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
-  th{background:#f6f2e8; font-weight:700}
-  .toc{font-size:15px; color:var(--muted)}
-  .toc a{margin-right:2px}
-  code{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.92em; background:#f3f1ea; padding:1px 5px; border-radius:4px}
-  footer{background:var(--ink); color:#c9c4b8; border-top:3px solid var(--gold)}
-  footer .wrap{max-width:980px; margin:0 auto; padding:22px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-size:15px}
-  footer
-  footer
+  html{scroll-behavior:smooth; scroll-padding-top:84px; -webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased; overflow-wrap:break-word}
+  a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px}
+  a:hover{color:var(--accent2)}
+  :focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+  code{font-family:var(--mono); font-size:.88em; background:var(--paper2); border:1px solid var(--line); border-radius:4px; padding:0 5px; white-space:nowrap}
+  .wrap{width:min(1140px, calc(100% - 48px)); margin:0 auto}
+  .skip{position:absolute; left:-9999px; top:0; background:var(--ink); color:#fff; padding:8px 14px; z-index:100}
+  .skip:focus{left:8px; top:8px}
+
+  /* Language visibility: both languages live in static HTML; default EN */
+  .fr{display:none}
+  html[lang="fr"] .fr{display:revert}
+  html[lang="fr"] .en{display:none}
+
+  /* Top bar */
+  .top{position:sticky; top:0; z-index:50; background:rgba(247,245,240,.97); border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex; align-items:center; gap:18px; min-height:64px; padding:8px 0; flex-wrap:wrap}
+  .wordmark{font-family:var(--serif); font-size:22px; letter-spacing:.22em; color:var(--ink); text-decoration:none; font-weight:400; white-space:nowrap}
+  .nav{display:flex; align-items:center; gap:4px 18px; margin-left:auto; flex-wrap:wrap}
+  .nav a{color:var(--ink2); text-decoration:none; font-size:15px; padding:4px 0; border-bottom:1px solid transparent}
+  .nav a:hover{border-bottom-color:var(--accent); color:var(--accent)}
+  .nav a.sep{padding-left:18px; border-left:1px solid var(--line2)}
+  .langs{display:inline-flex; border:1px solid var(--line2); border-radius:6px; overflow:hidden; background:var(--card)}
+  .langs button{appearance:none; border:0; background:transparent; color:var(--ink2); font:600 14px var(--sans); padding:5px 11px; cursor:pointer; letter-spacing:.04em}
+  .langs button + button{border-left:1px solid var(--line2)}
+  .langs button[aria-pressed="true"]{background:var(--ink); color:#fff}
+  .langs button:focus-visible{outline-offset:-3px}
+
+  /* Hero */
+  .hero{padding:72px 0 56px; border-bottom:1px solid var(--line)}
+  .hero .grid{display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:48px; align-items:start}
+  .kicker{margin:0 0 16px; font-size:13px; letter-spacing:.18em; text-transform:uppercase; font-weight:700; color:var(--accent)}
+  h1{font-family:var(--serif); font-weight:400; font-size:clamp(34px, 4.6vw, 56px); line-height:1.12; margin:0 0 22px; letter-spacing:-.005em; color:var(--ink)}
+  .lead{font-size:19px; line-height:1.65; color:var(--ink2); margin:0 0 18px; max-width:68ch}
+  .attrib{margin:26px 0 0; font-size:14px; letter-spacing:.06em; color:var(--muted)}
+  .facts{background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent); padding:22px 24px}
+  .facts h2{font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); margin:0 0 12px; font-weight:700}
+  .facts dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:9px 16px; font-size:15px}
+  .facts dt{color:var(--muted); font-weight:600}
+  .facts dd{margin:0; color:var(--ink)}
+
+  /* Sections */
+  section.block{padding:64px 0; border-bottom:1px solid var(--line)}
+  .sec-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:32px; margin-bottom:32px; align-items:end}
+  .sec-no{font-family:var(--mono); font-size:13px; color:var(--accent); letter-spacing:.1em; display:block; margin-bottom:8px}
+  h2.title{font-family:var(--serif); font-weight:400; font-size:clamp(28px, 3.2vw, 38px); line-height:1.2; margin:0; color:var(--ink)}
+  .sec-intro{margin:0; color:var(--ink2); font-size:17px; max-width:70ch}
+
+  .cards{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; margin:0; padding:0; list-style:none}
+  .card{background:var(--card); border:1px solid var(--line); padding:24px 22px 22px}
+  .card .num{font-family:var(--mono); font-size:13px; color:var(--accent); letter-spacing:.08em}
+  .card h3{font-family:var(--serif); font-weight:400; font-size:21px; line-height:1.3; margin:10px 0 10px; color:var(--ink)}
+  .card p{margin:0; color:var(--ink2); font-size:15.5px}
+
+  .sub-h{font-size:13px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; color:var(--muted); margin:0 0 16px; display:flex; align-items:center; gap:12px}
+  .sub-h::after{content:""; flex:1; height:1px; background:var(--line)}
+  .products{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; margin-bottom:44px}
+  .product{background:var(--card); border:1px solid var(--line); padding:28px 28px 24px; display:flex; flex-direction:column}
+  .product header{display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:6px}
+  .product h3{font-family:var(--serif); font-weight:400; font-size:26px; margin:0; color:var(--ink)}
+  .product h3 small{font-family:var(--mono); font-size:15px; color:var(--muted); margin-left:6px; letter-spacing:0}
+  .product .kind{margin:0 0 14px; color:var(--muted); font-size:15px}
+  .product ul{margin:0 0 18px; padding-left:20px; color:var(--ink2); font-size:15.5px}
+  .product li{margin:5px 0}
+  .product .plinks{margin-top:auto; display:flex; gap:8px 20px; flex-wrap:wrap; font-size:15px; font-weight:600}
+  .badge{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:3px 10px; border-radius:3px; border:1px solid; white-space:nowrap}
+  .b-pub{color:var(--ok); background:var(--okbg); border-color:#bcd6c6}
+  .b-show{color:var(--accent); background:#e8eef3; border-color:#c3d2de}
+  .b-rd{color:var(--rd); background:var(--rdbg); border-color:#d2cbe3}
+
+  .rd{border:1px dashed var(--line2); background:var(--paper2); padding:26px 28px}
+  .rd-head{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:6px}
+  .rd-head h3{font-family:var(--serif); font-weight:400; font-size:24px; margin:0}
+  .rd > p{margin:0 0 18px; color:var(--ink2); font-size:15.5px; max-width:80ch}
+  .rd ol{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px 28px; counter-reset:rd}
+  .rd li{counter-increment:rd; padding-left:38px; position:relative}
+  .rd li::before{content:counter(rd, decimal-leading-zero); position:absolute; left:0; top:2px; font-family:var(--mono); font-size:13px; color:var(--rd)}
+  .rd li strong{display:block; color:var(--ink)}
+  .rd li span{color:var(--ink2); font-size:15px}
+
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); background:var(--card)}
+  table{width:100%; border-collapse:collapse; font-size:15.5px}
+  th,td{padding:12px 16px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line)}
+  thead th{background:var(--paper2); font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink2)}
+  tbody tr:last-child td{border-bottom:0}
+  td.area{font-weight:600; white-space:nowrap; color:var(--ink)}
+  .st{display:inline-block; font-size:13px; font-weight:700; padding:2px 9px; border-radius:3px; border:1px solid; white-space:nowrap}
+  .s-ok{color:var(--ok); background:var(--okbg); border-color:#bcd6c6}
+  .s-part{color:var(--part); background:var(--partbg); border-color:#e3d3a8}
+  .caption{margin:10px 0 0; font-size:14px; color:var(--muted)}
+
+  .nonclaims{margin-top:28px; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); padding:22px 26px}
+  .nonclaims h3{margin:0 0 8px; font-family:var(--serif); font-weight:400; font-size:22px}
+  .nonclaims ul{margin:0; padding-left:20px; color:var(--ink2)}
+  .nonclaims li{margin:4px 0}
+  .doclinks{display:flex; gap:10px 26px; flex-wrap:wrap; margin:24px 0 0; padding:0; list-style:none; font-weight:600}
+
+  .contact{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px}
+  .contact .c{background:var(--card); border:1px solid var(--line); padding:26px 28px}
+  .contact h3{margin:0 0 6px; font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+  .contact .mail{font-family:var(--serif); font-size:24px; word-break:break-all}
+  .contact p{margin:8px 0 0; color:var(--ink2); font-size:15.5px}
+
+  footer{background:var(--ink); color:#d9dee5; padding:36px 0}
+  footer a{color:#e6edf4}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; gap:18px 28px; flex-wrap:wrap}
+  footer .flinks{display:flex; gap:8px 20px; flex-wrap:wrap; font-size:15px}
+
+  @media (max-width:1000px){
+    .cards{grid-template-columns:repeat(2, minmax(0,1fr))}
+    .hero .grid{grid-template-columns:1fr; gap:32px}
+    .sec-head{grid-template-columns:1fr; gap:12px}
+  }
   @media (max-width:720px){
     body{font-size:16px}
-    .brand{font-size:24px}
-    h1{font-size:27px}
-    .summary ul{columns:1}
-    section.lang{padding:22px 18px 26px}
-    table, thead, tbody, tr, th, td{display:block}
-    thead{display:none}
-    td{border:none; padding:4px 0}
-    tr{border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin-bottom:10px}
+    .wrap{width:calc(100% - 32px)}
+    .top .wrap{gap:8px 12px; min-height:56px}
+    .wordmark{font-size:19px; letter-spacing:.16em}
+    .nav{width:100%; margin-left:0; gap:4px 14px; padding-bottom:4px}
+    .nav a{font-size:14px}
+    .nav a.sep{padding-left:14px}
+    .hero{padding:44px 0 40px}
+    .lead{font-size:17px}
+    section.block{padding:44px 0}
+    .cards, .products, .rd ol, .contact{grid-template-columns:1fr}
+    .product, .rd, .contact .c{padding:22px 20px}
+    th,td{padding:10px 12px}
+    td.area{white-space:normal}
+    .tablewrap{overflow-x:visible}
+    table, tbody, tr, td{display:block; width:100%}
+    thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+    tbody tr{padding:12px 14px; border-bottom:1px solid var(--line)}
+    tbody tr:last-child{border-bottom:0}
+    td{border-bottom:0; padding:2px 0}
+    td.area{font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent)}
+    td:last-child{padding-top:6px}
+    code{white-space:normal; overflow-wrap:anywhere}
+    table{font-size:14.5px}
   }
-  @media print{
-    nav.langs{display:none}
-    section.lang{box-shadow:none; break-inside:auto}
-    .top, footer{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  @media print{.top{position:static} .langs{display:none}}
+
+  /* Editorial figures */
+  .figure{margin:0}
+  .figure .frame{overflow:hidden; border:1px solid var(--line2); background:var(--paper2)}
+  .figure img{display:block; width:100%; height:100%; object-fit:cover}
+  .figure figcaption{margin:10px 0 0; font-size:14px; letter-spacing:.02em; color:var(--muted)}
+  .figure-hero{padding:40px 0 44px; border-bottom:1px solid var(--line)}
+  .figure-hero .frame{aspect-ratio:21/9}
+  .figure-band{margin:0 0 44px}
+  .figure-band .frame{aspect-ratio:21/9}
+
+  /* Refined fluidity */
+  .nav a{position:relative; border-bottom-color:transparent !important}
+  .nav a::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:left center}
+  .nav a:hover::after, .nav a:focus-visible::after{transform:scaleX(1)}
+  main{transition:opacity .22s ease}
+  main.lang-fade{opacity:0}
+
+  @media (prefers-reduced-motion: no-preference){
+    .nav a::after{transition:transform .38s cubic-bezier(0.22, 1, 0.36, 1)}
+    .nav a, .flinks a, a{transition:color .25s cubic-bezier(0.22, 1, 0.36, 1)}
+    .langs button{transition:background-color .3s cubic-bezier(0.22, 1, 0.36, 1), color .3s cubic-bezier(0.22, 1, 0.36, 1)}
+    .card, .product, .contact .c, .facts{
+      transition:border-color .35s cubic-bezier(0.22, 1, 0.36, 1), transform .35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow .35s cubic-bezier(0.22, 1, 0.36, 1), opacity .6s cubic-bezier(0.22, 1, 0.36, 1)}
+    .card:hover, .product:hover, .contact .c:hover{
+      border-color:var(--line2); transform:translateY(-2px); box-shadow:0 6px 18px rgba(20,32,46,.06)}
+    .figure img{transition:transform 700ms cubic-bezier(0.22, 1, 0.36, 1)}
+    .figure .frame:hover img{transform:scale(1.018)}
+    /* Scroll reveal: only active when JS adds .reveal; without JS everything stays visible */
+    .reveal{opacity:0; transform:translateY(12px); transition:opacity .7s cubic-bezier(0.22, 1, 0.36, 1), transform .7s cubic-bezier(0.22, 1, 0.36, 1)}
+    .reveal.is-visible{opacity:1; transform:none}
   }
+  @media (prefers-reduced-motion: reduce){ main{transition:none} }
+
+  @media (max-width:720px){
+    .figure-hero{padding:24px 0 28px}
+    .figure-hero .frame, .figure-band .frame{aspect-ratio:16/9}
+  }
+  @media print{.reveal{opacity:1 !important; transform:none !important}}
+  /* Product preview video */
+  .preview{margin:4px 0 18px}
+  .preview video{display:block; width:100%; height:auto; aspect-ratio:16/9; background:#0b1420; border:1px solid var(--line2)}
+  .preview figcaption{margin:8px 0 0; font-size:13.5px; color:var(--muted)}
+
+  /* SI / AI nuance */
+  .nuance{margin:22px 0 0; border-left:3px solid var(--accent); padding:2px 0 2px 18px; max-width:68ch}
+  .nuance p{margin:8px 0; color:var(--ink2); font-size:16px; line-height:1.6}
+  .nuance strong{color:var(--ink)}
+
+  /* Static zero-collection contact form */
+  .cform{margin-top:20px; background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent); padding:28px 28px 26px}
+  .cform-title{font-family:var(--serif); font-weight:400; font-size:24px; margin:0 0 8px; color:var(--ink)}
+  .cform-note{margin:0 0 20px; color:var(--ink2); font-size:15px; max-width:80ch}
+  .cform .frow{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 20px}
+  .cform .field{margin:0 0 16px; min-width:0}
+  .cform label{display:block; font-size:14px; font-weight:600; color:var(--ink2); margin:0 0 6px}
+  .cform .opt{font-weight:400; color:var(--muted)}
+  .cform input, .cform select, .cform textarea{width:100%; font:inherit; font-size:16px; color:var(--ink); background:#fff; border:1px solid var(--line2); border-radius:4px; padding:9px 12px}
+  .cform textarea{resize:vertical; min-height:120px}
+  .cform input:focus, .cform select:focus, .cform textarea:focus{border-color:var(--accent)}
+  .cform-actions{display:flex; align-items:center; gap:12px 14px; flex-wrap:wrap; margin-top:4px}
+  .btn{appearance:none; font:600 15px var(--sans); padding:10px 18px; border-radius:4px; border:1px solid var(--accent); background:var(--card); color:var(--accent); cursor:pointer}
+  .btn:hover{background:var(--paper2)}
+  .btn-primary{background:var(--accent); color:#fff}
+  .btn-primary:hover{background:var(--accent2)}
+  .cform-status{font-size:14.5px; color:var(--ok); font-weight:600}
+  .cform-status.warn{color:var(--part)}
+  @media (max-width:720px){
+    .cform{padding:22px 20px}
+    .cform .frow{grid-template-columns:1fr}
+    .btn{width:100%}
+  }
+
+  /* Policy pages */
+  .policy-hero{padding:56px 0 36px; border-bottom:1px solid var(--line)}
+  .policy-hero h1{margin-bottom:12px}
+  .policy-hero .lead{margin-bottom:0}
+  .policy{padding:40px 0 64px}
+  .policy section.lang{background:var(--card); border:1px solid var(--line); padding:36px 44px 40px}
+  .policy .langtag{display:inline-block; font-size:12px; letter-spacing:.16em; font-weight:700; color:var(--accent); margin-bottom:6px}
+  .policy section.lang > h2{font-family:var(--serif); font-weight:400; font-size:clamp(26px, 3vw, 34px); line-height:1.2; margin:0 0 10px; padding-bottom:14px; border-bottom:1px solid var(--line); color:var(--ink)}
+  .policy h3{font-family:var(--serif); font-weight:400; font-size:23px; line-height:1.3; margin:34px 0 8px; color:var(--ink)}
+  .policy h3 .n{font-family:var(--mono); font-size:16px; color:var(--accent); margin-right:10px}
+  .policy p{margin:8px 0}
+  .policy ul{margin:8px 0; padding-left:22px}
+  .policy li{margin:4px 0}
+  .policy .meta{display:flex; gap:8px 28px; flex-wrap:wrap; color:var(--muted); font-size:15px; margin:0 0 22px}
+  .policy .summary{background:var(--okbg); border:1px solid #bcd6c6; border-left:4px solid var(--ok); padding:18px 22px; margin:0 0 26px}
+  .policy .summary h2{margin:0 0 10px; font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--ok); font-weight:700}
+  .policy .summary ul{margin:0; padding-left:20px; columns:2; column-gap:36px}
+  .policy .summary li{break-inside:avoid; margin:3px 0}
+  .policy .toc{font-size:15px; color:var(--muted); line-height:1.9}
+  .policy .toc a{margin-right:2px}
+  .policy .tablewrap, .policy table{margin:12px 0}
+  .policy table{border:1px solid var(--line)}
+  .policy th, .policy td{border-bottom:1px solid var(--line)}
+  .policy .status, .policy .st{display:inline-block; font-size:13px; font-weight:700; padding:2px 9px; border-radius:3px; border:1px solid; white-space:nowrap}
+  .policy .s-ok{color:var(--ok); background:var(--okbg); border-color:#bcd6c6}
+  .policy .s-part{color:var(--part); background:var(--partbg); border-color:#e3d3a8}
+  .policy .note{background:var(--paper2); border-left:4px solid var(--accent); padding:12px 16px; margin:12px 0}
+  .policy .backlinks{display:flex; gap:10px 26px; flex-wrap:wrap; margin:26px 0 0; padding:0; list-style:none; font-weight:600}
+  @media (max-width:720px){
+    .policy-hero{padding:36px 0 28px}
+    .policy{padding:24px 0 44px}
+    .policy section.lang{padding:22px 18px 26px}
+    .policy .summary ul{columns:1}
+    .policy table, .policy thead, .policy tbody, .policy tr, .policy th, .policy td{display:block; width:100%}
+    .policy thead{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+    .policy table{border:1px solid var(--line)}
+    .policy tr{border-bottom:1px solid var(--line); padding:10px 12px}
+    .policy tbody tr:last-child{border-bottom:0}
+    .policy td{border:0; padding:2px 0}
+    .policy td:first-child{font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:600}
+  }
+  /* Without JavaScript both languages stay readable */
+  .nav a[aria-current="page"]{color:var(--accent)}
+  .nav a[aria-current="page"]::after{transform:scaleX(1)}
 </style>
 </head>
 <body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="fr" lang="fr">Aller au contenu</span></a>
 
-<header class="top">
+<div class="top">
   <div class="wrap">
-    <div>
-      <p class="brand">DATACOMSAT<small>SOFTWARE &amp; SYSTEMS LAB</small></p>
-      <h1>Privacy Policy · Politique de confidentialité</h1>
-      <p class="sub">Kimoop Lab &amp; DATACOMSAT 100% offline / local applications · applications 100 % hors-ligne / locales</p>
-    </div>
-    
+    <a class="wordmark" href="/" aria-label="DATACOMSAT">DATACOMSAT</a>
+    <nav class="nav" aria-label="Main / Principale">
+      <a href="/#thesis"><span class="en">Thesis</span><span class="fr" lang="fr">Thèse</span></a>
+      <a href="/#products"><span class="en">Products</span><span class="fr" lang="fr">Produits</span></a>
+      <a href="/#governance"><span class="en">Governance</span><span class="fr" lang="fr">Gouvernance</span></a>
+      <a href="/#contact"><span class="en">Contact</span><span class="fr" lang="fr">Contact</span></a>
+      <a class="sep" href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+      <a href="/privacy/" aria-current="page"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+      <span class="langs" role="group" aria-label="Language / Langue">
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="fr" lang="fr" aria-pressed="false">FR</button>
+      </span>
+    </nav>
   </div>
-</header>
+</div>
 
-<nav class="langs" aria-label="Language / Langue">
+<main id="main">
+
+<section class="policy-hero" aria-labelledby="h-policy">
   <div class="wrap">
-    <span>Language / Langue :</span>
-    <a class="btn" href="#en" lang="en">English</a>
-    <a class="btn" href="#fr" lang="fr">Français</a>
+    <p class="kicker"><span class="en">DATACOMSAT · Trust &amp; governance</span><span class="fr" lang="fr">DATACOMSAT · Confiance et gouvernance</span></p>
+    <h1 id="h-policy"><span class="en">Privacy Policy</span><span class="fr" lang="fr">Politique de confidentialité</span></h1>
+    <p class="lead"><span class="en">How DATACOMSAT applications handle information: 100% offline, no personal data collected.</span><span class="fr" lang="fr">Comment les applications DATACOMSAT traitent les informations : 100 % hors ligne, aucune donnée personnelle collectée.</span></p>
   </div>
-</nav>
+</section>
 
-<main>
+<div class="policy">
+<div class="wrap">
 
 <!-- ======================= ENGLISH ======================= -->
-<section class="lang" id="en" lang="en">
+<section class="lang en" id="en" lang="en">
   <div class="langtag">ENGLISH</div>
   <h2>Privacy Policy</h2>
   <p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 27 December 2026</span></p>
@@ -207,7 +433,7 @@
 </section>
 
 <!-- ======================= FRANÇAIS ======================= -->
-<section class="lang" id="fr" lang="fr">
+<section class="lang fr" id="fr" lang="fr">
   <div class="langtag">FRANÇAIS</div>
   <h2>Politique de confidentialité</h2>
   <p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 27 décembre 2026</span></p>
@@ -318,14 +544,84 @@
   <p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
 </section>
 
+<ul class="backlinks">
+  <li><a href="/"><span class="en">← Home</span><span class="fr" lang="fr">← Accueil</span></a></li>
+  <li><a href="/security/"><span class="en">Security Policy →</span><span class="fr" lang="fr">Politique de sécurité →</span></a></li>
+  <li><a href="/.well-known/security.txt"><code>/.well-known/security.txt</code> →</a></li>
+</ul>
+</div>
+</div>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <span>DATACOMSAT · Privacy Policy / Politique de confidentialité · <a href="#en" style="color:#ecc46e">English</a> · <a href="#fr" style="color:#ecc46e">Français</a></span>
-    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span><img src="data:image/png;base64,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" alt="Signature DATACOMSAT"></span>
+    <nav class="flinks" aria-label="Footer / Pied de page">
+      <a href="/"><span class="en">Home</span><span class="fr" lang="fr">Accueil</span></a>
+      <a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+      <a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+      <a href="/.well-known/security.txt">security.txt</a>
+      <a href="https://github.com/DATACOMSAT" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/showcase/datacomsat" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://x.com/DATACOMSAT" rel="noopener noreferrer">X</a>
+    </nav>
+    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
+  </div>
   </div>
 </footer>
 
+<script>
+(function(){
+  var root = document.documentElement;
+  function apply(lang){
+    lang = (lang === "fr") ? "fr" : "en";
+    root.lang = lang;
+    var btns = document.querySelectorAll("[data-set-lang]");
+    for (var i = 0; i < btns.length; i++){
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-set-lang") === lang ? "true" : "false");
+    }
+    document.title = lang === "fr" ? "Politique de confidentialité — DATACOMSAT" : "Privacy Policy — DATACOMSAT";
+  }
+  function fromHash(h){
+    if (h === "#fr" || h.indexOf("#fr-") === 0) return "fr";
+    if (h === "#en" || h.indexOf("#en-") === 0) return "en";
+    return null;
+  }
+  var btns = document.querySelectorAll("[data-set-lang]");
+  for (var i = 0; i < btns.length; i++){
+    btns[i].addEventListener("click", function(){
+      var l = this.getAttribute("data-set-lang");
+      if (l === root.lang) return;
+      var main = document.getElementById("main");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (main && !reduce){
+        main.classList.add("lang-fade");
+        window.setTimeout(function(){ apply(l); main.classList.remove("lang-fade"); }, 180);
+      } else {
+        apply(l);
+      }
+      try { history.replaceState(null, "", l === "fr" ? "#fr" : location.pathname + location.search); } catch(e) {}
+    });
+  }
+  apply(fromHash(location.hash) || "en");
+  var motionOk = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if (motionOk && "IntersectionObserver" in window){
+    var targets = document.querySelectorAll(".policy section.lang, .policy-hero .wrap > *");
+    for (var k = 0; k < targets.length; k++){
+      var t = targets[k];
+      if (t.getBoundingClientRect().top < window.innerHeight * 0.92) continue;
+      t.classList.add("reveal");
+      t.classList.add("is-visible");
+    }
+  }
+  window.addEventListener("hashchange", function(){
+    var l = fromHash(location.hash);
+    if (l) apply(l);
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (el) el.scrollIntoView();
+  });
+})();
+</script>
 </body>
 </html>
