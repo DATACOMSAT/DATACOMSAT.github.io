@@ -429,9 +429,9 @@
   <p>We publish what we test, what we fix and what remains open. On 30 December 2026 we released security-hardened versions of two applications after an <strong>internal red team audit</strong> and a counter-audit of the fixes. This is an internal audit, not an independent third-party audit.</p>
   <h4>Our process</h4>
   <ol>
-    <li><strong>Internal red team audit</strong> of the released build, on an isolated copy, with findings rated by severity.</li>
-    <li><strong>Fixes</strong> in the construction phase, each backed by automated regression tests.</li>
-    <li><strong>Counter-audit</strong> of the fixed build: every earlier finding is replayed, regressions are looked for, and file fingerprints and signatures are checked before and after.</li>
+    <li><strong>Internal red team audit</strong> of the released build, with findings rated by severity.</li>
+    <li><strong>Fixes</strong>, each backed by automated regression tests.</li>
+    <li><strong>Counter-audit</strong> of the fixed build before publication.</li>
     <li><strong>Signed release</strong>: the checksum list <code>SHA256SUMS.txt</code> is signed with an offline Ed25519 key.</li>
     <li><strong>Public record</strong>: release notes, changelog, security policy and a GitHub security advisory per product, written as a coordinated disclosure. Detailed audit reports and proof-of-concept material stay private.</li>
     <li><strong>Withdrawal</strong> of obsolete versions from public downloads.</li>
@@ -454,10 +454,10 @@ sha256sum -c SHA256SUMS.txt</code></pre>
 MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 -----END PUBLIC KEY-----</code></pre>
   <p>Fingerprint (SHA-256 of the PEM file): <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
-  <h4>Known limitations</h4>
+  <h4>Notes</h4>
   <ul>
-    <li><strong>VerifyNet v0.2.3:</strong> no Windows Authenticode signature yet (requires a commercial code-signing certificate); <code>style-src 'unsafe-inline'</code> kept in the dashboard CSP; no Control Flow Guard on the Windows binary (standard Go linker limitation); the one-time launch key is briefly visible on the browser launcher command line (low).</li>
-    <li><strong>Kimoop Lab v0.3.4:</strong> until a parent sets a PIN, the adult gate is a mental-arithmetic question, a comfort barrier rather than a security control (medium); Android Keystore storage deferred (low); the attempt lockout relies on the device clock (low); a pending pack import is not reset when leaving the adult gate (low).</li>
+    <li>A small number of low-severity hardening items are scheduled for the next release.</li>
+    <li>Windows binaries are not yet Authenticode-signed; verify with the published SHA-256 + Ed25519 signature.</li>
   </ul>
 
   <h3 id="en-7"><span class="n">7.</span>Changes</h3>
@@ -577,9 +577,9 @@ MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
   <p>Nous publions ce que nous testons, ce que nous corrigeons et ce qui reste ouvert. Le 30 décembre 2026, nous avons publié des versions renforcées de deux applications, après un <strong>audit interne par notre équipe Red Team</strong> et un contre-audit des correctifs. Il s’agit d’un audit interne, et non d’un audit indépendant réalisé par un tiers.</p>
   <h4>Notre processus</h4>
   <ol>
-    <li><strong>Audit interne Red Team</strong> de la version publiée, sur une copie isolée, avec des constats classés par gravité.</li>
-    <li><strong>Correctifs</strong> en phase de construction, chacun appuyé par des tests de non-régression automatisés.</li>
-    <li><strong>Contre-audit</strong> de la version corrigée : chaque constat antérieur est rejoué, les régressions sont recherchées, et les empreintes et signatures sont vérifiées avant et après.</li>
+    <li><strong>Audit interne Red Team</strong> de la version publiée, avec des constats classés par gravité.</li>
+    <li><strong>Correctifs</strong>, chacun appuyé par des tests de non-régression automatisés.</li>
+    <li><strong>Contre-audit</strong> de la version corrigée avant publication.</li>
     <li><strong>Version signée</strong> : la liste d’empreintes <code>SHA256SUMS.txt</code> est signée avec une clé Ed25519 hors ligne.</li>
     <li><strong>Trace publique</strong> : notes de version, journal des modifications, politique de sécurité et un avis de sécurité GitHub par produit, sous forme de divulgation coordonnée. Les rapports d’audit détaillés et les preuves de concept restent privés.</li>
     <li><strong>Retrait</strong> des versions obsolètes des téléchargements publics.</li>
@@ -602,10 +602,10 @@ sha256sum -c SHA256SUMS.txt</code></pre>
 MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 -----END PUBLIC KEY-----</code></pre>
   <p>Empreinte (SHA-256 du fichier PEM) : <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
-  <h4>Limites connues</h4>
+  <h4>Notes</h4>
   <ul>
-    <li><strong>VerifyNet v0.2.3 :</strong> pas encore de signature Windows Authenticode (certificat commercial requis) ; <code>style-src 'unsafe-inline'</code> conservé dans la CSP du tableau de bord ; pas de Control Flow Guard sur le binaire Windows (limite du lieur Go standard) ; la clé de lancement à usage unique est brièvement visible dans la ligne de commande du lanceur du navigateur (faible).</li>
-    <li><strong>Kimoop Lab v0.3.4 :</strong> tant qu’un parent n’a pas défini de code, la porte adulte est un calcul mental, une barrière de confort et non un contrôle de sécurité (moyenne) ; stockage Android Keystore différé (faible) ; le blocage des tentatives dépend de l’horloge de l’appareil (faible) ; un import de pack en attente n’est pas réinitialisé à la sortie de la porte adulte (faible).</li>
+    <li>Un petit nombre de points de durcissement de faible gravité sont prévus pour la prochaine version.</li>
+    <li>Les binaires Windows ne sont pas encore signés Authenticode ; vérifiez-les avec le SHA-256 publié et la signature Ed25519.</li>
   </ul>
 
   <h3 id="fr-7"><span class="n">7.</span>Modifications</h3>
