@@ -346,24 +346,22 @@ code{overflow-wrap:anywhere}
 <h3 id="en-1">In short</h3>
 <p>Kimoop Lab is an educational quiz game for Android, in French, English and Arabic.<br/>
 The game runs on the device, with no account: we collect no data and we do not track players.<br/>
-Children and teenagers open the game and play questions suited to their age band right away.<br/>
-To play, a parental PIN is required only for the questions reserved for adults.<br/>
-This PIN opens part of the content; it does not tell us who is holding the device.<br/>
-Separate Children, Teen and Adult editions are planned, each with its own content.<br/>
+Players open the game and play questions suited to their age band right away, without any code.<br/>
+The application does not try to find out who is holding the device.<br/>
+30/12/2026: the adult band and PIN have been removed from the public app; Kimoop Lab is now a fully educational app with no permissions.<br/>
 If a security issue is found, we fix it promptly and publish a clear public advisory.<br/>
 No application has zero risk: we prefer to say so and to show how anyone can verify our releases.</p>
 <h3 id="en-2">In detail</h3>
 <h3 id="en-3">1. Local-first, rather than cloud by default</h3>
 <p>Kimoop Lab was designed to run entirely on the device. Questions and scores stay on the phone or tablet. A child can play without a connection, and a family does not need to create an account to get started. In our other tools, the cloud remains an optional choice for continuity, never a requirement for using the product.</p>
 <h3 id="en-4">2. Not trying to identify the player</h3>
-<p>On a shared tablet, a PIN only shows that someone knows the code. It does not show who that person is. Trying to recognize each player would mean, for example, observing how quickly they answer, how they touch the screen or when they play. This would involve collecting behavioral data, possibly biometric data, setting up telemetry and building profiles.</p>
+<p>On a shared tablet, a code would only show that someone knows it. It would not show who that person is. Trying to recognize each player would mean, for example, observing how quickly they answer, how they touch the screen or when they play. This would involve collecting behavioral data, possibly biometric data, setting up telemetry and building profiles.</p>
 <p>Under the GDPR, personal data must be limited to what is necessary (Article 5), and data protection must be ensured by design and by default (Article 25). Children's data deserve specific protection. Processing biometric data for the purpose of uniquely identifying a person is, as a rule, prohibited, subject to the exceptions set out in the regulation (Article 9).</p>
 <ul><li>In France, when an online service is offered directly to a child and the processing is based on consent, a child under 15 needs the joint consent of the holder or holders of parental responsibility (GDPR Article 8 and Article 45 of the French Data Protection Act, loi Informatique et Libertés).</li><li>The CNIL, the French data protection authority, recommends avoiding the profiling of minors and building safeguards into services from the design stage. It also recommends parental control tools that respect privacy.</li><li>For apps aimed at children, the Google Play Families policies require developers to disclose any collection of personal and sensitive information, including through third-party software, and restrict the transmission of advertising and device identifiers.</li></ul>
 <p>Any data collected would also have to be stored and protected and, if transmitted, secured in transit. This would increase the attack surface. A recognition system could also make mistakes. We therefore chose not to collect such data.</p>
 <h3 id="en-5">3. Protection by design through separated content</h3>
-<p>Questions are already divided into age bands: 5–12, 12–16, 16–21 and adults. The question pack is signed with Ed25519, which allows the app to verify its authenticity.</p>
-<p>Parental controls have evolved. Previously, some other age bands could also be locked with a PIN. With v0.3.6, children and teenagers can start the game without a PIN. The parental PIN is required only for the adult age band and for importing content. This change answers a simple need: learning should remain easy.</p>
-<p>The next planned step is three separate editions: Children, Teen and Adult. Each edition would contain only its own questions. A parent would then protect their child simply by choosing which edition to install, without the app needing to know who is playing. These editions are not yet available; their release date is n/d.</p>
+<p>Questions are divided into three age bands: 5–12, 12–16 and 16–21. The question pack is signed with Ed25519, which allows the app to verify its authenticity.</p>
+<p>Our approach has evolved. Earlier versions included a restricted age band and an access code. Since v0.3.7, the public app contains only educational content for the 5–12, 12–16 and 16–21 bands, and it opens directly. 30/12/2026: the adult band and PIN have been removed from the public app; Kimoop Lab is now a fully educational app with no permissions. This choice answers a simple need: learning should remain easy, and nothing in the app should create confusion about its educational purpose.</p>
 <h3 id="en-6">4. Checking every release and informing the public</h3>
 <p>Before each release, our internal red team reviews the version. Each finding is given a severity, a CWE classification and, where assigned, a CVSS score. Reviews refer to OWASP MASVS for Android and OWASP ASVS for tools such as VerifyNet. Fixes are checked in a counter-audit before publication.</p>
 <p>When an issue is fixed, we publish a GitHub security advisory. It states the severity, the affected versions and the fixed version, so that everyone knows whether to update. We do not publish details that would make a vulnerability easier to exploit.</p>
@@ -372,7 +370,7 @@ No application has zero risk: we prefer to say so and to show how anyone can ver
 <h3 id="en-8">6. Using capital carefully</h3>
 <p>A local app does not need central infrastructure for each user to play. We therefore do not incur cloud costs before real usage justifies them. Available resources go into development, automated testing and security. The number of servers needed does not grow with the number of games played.</p>
 <h3 id="en-9">7. Our limits</h3>
-<p>Our principle is to certify and stand behind what we deliver, while acknowledging that mistakes are possible and that zero risk does not exist. An internal audit describes the state of a version at a given time. A parent may also make a different choice: open the adult age band, share the PIN or, later, install an edition intended for an older audience. That choice belongs to the parent.</p>
+<p>Our principle is to certify and stand behind what we deliver, while acknowledging that mistakes are possible and that zero risk does not exist. An internal audit describes the state of a version at a given time. Parents remain free to choose which educational content their children use, and to accompany them while they play.</p>
 <p>— DATACOMSAT, DATACOMSAT
 DATACOMSAT</p></section>
 <!-- ======================= FRANÇAIS ======================= -->
@@ -380,24 +378,22 @@ DATACOMSAT</p></section>
 <h3 id="fr-1">En quelques mots</h3>
 <p>Kimoop Lab est un jeu de quiz éducatif sur Android, en français, en anglais et en arabe.<br/>
 Le jeu fonctionne sur l'appareil, sans compte : nous ne collectons aucune donnée et nous ne suivons pas les joueurs.<br/>
-Les enfants et les adolescents ouvrent le jeu et jouent directement aux questions adaptées à leur tranche d'âge.<br/>
-Pour jouer, un code parental est demandé uniquement pour les questions réservées aux adultes.<br/>
-Ce code ouvre une partie du contenu ; il ne permet pas de savoir qui tient l'appareil.<br/>
-Des éditions séparées Enfant, Ado et Adulte sont prévues, chacune avec son propre contenu.<br/>
+Les joueurs ouvrent le jeu et jouent directement aux questions adaptées à leur tranche d'âge, sans aucun code.<br/>
+L'application ne cherche pas à savoir qui tient l'appareil.<br/>
+30/12/2026 : la tranche adulte et le code PIN ont été retirés de l'application publique ; Kimoop Lab est désormais une application entièrement éducative, sans aucune permission.<br/>
 Si un problème de sécurité est constaté, nous le corrigeons rapidement et publions un avis public clair.<br/>
 Aucune application n'offre un risque zéro : nous préférons le dire et montrer comment chacun peut vérifier nos versions.</p>
 <h3 id="fr-2">En détail</h3>
 <h3 id="fr-3">1. Le fonctionnement local d'abord, plutôt que le cloud par défaut</h3>
 <p>Kimoop Lab a été conçu pour fonctionner entièrement sur l'appareil. Les questions et les scores restent sur le téléphone ou la tablette. Un enfant peut ainsi jouer sans connexion, et une famille n'a pas à créer de compte pour commencer. Quand nous concevons d'autres outils, le cloud reste un choix possible pour assurer la continuité, jamais une condition pour utiliser le produit.</p>
 <h3 id="fr-4">2. Ne pas chercher à identifier le joueur</h3>
-<p>Sur une tablette partagée, un code PIN prouve seulement que la personne connaît ce code. Il ne dit pas qui elle est. Pour essayer de reconnaître chaque joueur, il faudrait par exemple observer la vitesse de ses réponses, sa façon de toucher l'écran ou ses horaires de jeu. Cela reviendrait à recueillir des données comportementales, éventuellement biométriques, à mettre en place une télémétrie et à établir des profils.</p>
+<p>Sur une tablette partagée, un code prouverait seulement que la personne le connaît. Il ne dirait pas qui elle est. Pour essayer de reconnaître chaque joueur, il faudrait par exemple observer la vitesse de ses réponses, sa façon de toucher l'écran ou ses horaires de jeu. Cela reviendrait à recueillir des données comportementales, éventuellement biométriques, à mettre en place une télémétrie et à établir des profils.</p>
 <p>Le RGPD demande notamment de limiter les données à ce qui est nécessaire (article 5) et d'assurer la protection des données dès la conception et par défaut (article 25). Il accorde une protection particulière aux données des enfants. Les données biométriques utilisées pour identifier une personne de manière unique relèvent, en principe, d'une catégorie dont le traitement est interdit, sauf exceptions prévues par le texte (article 9).</p>
 <ul><li>En France, pour un service en ligne proposé directement à un enfant, lorsque le traitement repose sur le consentement, un enfant de moins de 15 ans doit avoir l'accord conjoint du ou des titulaires de l'autorité parentale (article 8 du RGPD et article 45 de la loi Informatique et Libertés).</li><li>La CNIL recommande d'éviter le profilage des mineurs et de mettre en place des garanties dès la conception. Elle recommande aussi des outils de contrôle parental respectueux de la vie privée.</li><li>Pour les applications destinées aux enfants, les règles Google Play Familles exigent de déclarer la collecte d'informations personnelles et sensibles, y compris par des logiciels tiers, et limitent la transmission d'identifiants publicitaires ou d'appareil.</li></ul>
 <p>Chaque donnée recueillie devrait en outre être stockée, protégée et, si elle était transmise, sécurisée pendant son transfert. Cela élargirait la surface d'attaque. Un système de reconnaissance pourrait aussi se tromper. Nous avons donc préféré ne pas recueillir ces données.</p>
 <h3 id="fr-5">3. Protéger par la conception du contenu</h3>
-<p>Les questions sont déjà réparties par tranche d'âge : 5–12 ans, 12–16 ans, 16–21 ans et adultes. Le pack de questions est signé avec Ed25519, ce qui permet à l'application de vérifier son authenticité.</p>
-<p>Le contrôle parental a évolué. Auparavant, certaines tranches pouvaient elles aussi être verrouillées par un code. Avec la v0.3.6, l'enfant ou l'adolescent peut lancer le jeu sans code. Le code parental n'est demandé que pour la tranche adulte, ainsi que pour importer du contenu. Ce changement répond à une demande simple : apprendre doit rester facile.</p>
-<p>La prochaine étape prévue consiste à proposer trois éditions séparées : Enfant, Ado et Adulte. Chaque édition ne contiendrait que ses propres questions. Un parent protégerait alors son enfant en choisissant simplement l'édition installée, sans que l'application ait besoin de savoir qui joue. Ces éditions ne sont pas encore disponibles ; leur date n'est pas encore fixée (n/d).</p>
+<p>Les questions sont réparties en trois tranches d'âge : 5–12 ans, 12–16 ans et 16–21 ans. Le pack de questions est signé avec Ed25519, ce qui permet à l'application de vérifier son authenticité.</p>
+<p>Notre approche a évolué. Les versions précédentes comportaient une tranche d'âge restreinte et un code d'accès. Depuis la v0.3.7, l'application publique ne contient qu'un contenu éducatif pour les tranches 5-12, 12-16 et 16-21, et elle s'ouvre directement. 30/12/2026 : la tranche adulte et le code PIN ont été retirés de l'application publique ; Kimoop Lab est désormais une application entièrement éducative, sans aucune permission. Ce choix répond à une demande simple : apprendre doit rester facile, et rien dans l'application ne doit créer d'amalgame sur sa vocation éducative.</p>
 <h3 id="fr-6">4. Vérifier avant chaque version et informer publiquement</h3>
 <p>Avant chaque publication, notre red team interne examine la version. Chaque constat reçoit une gravité, une classification CWE et, lorsqu'il est établi, un score CVSS. Les examens s'appuient sur l'OWASP MASVS pour Android et l'OWASP ASVS pour nos outils comme VerifyNet. Les correctifs sont contrôlés par un contre-audit avant la publication.</p>
 <p>Lorsqu'un problème est corrigé, nous publions un avis de sécurité GitHub. Celui-ci indique la gravité, les versions concernées et la version corrigée, afin que chacun sache s'il doit mettre à jour son application. Nous ne publions pas les détails qui faciliteraient l'exploitation d'une faille.</p>
@@ -406,7 +402,7 @@ Aucune application n'offre un risque zéro : nous préférons le dire et montrer
 <h3 id="fr-8">6. Utiliser le capital avec sobriété</h3>
 <p>Une application locale n'a pas besoin d'une infrastructure centrale pour faire jouer chaque utilisateur. Nous n'engageons donc pas de coûts cloud avant qu'un usage réel le justifie. Les moyens disponibles vont au développement, aux tests automatisés et à la sécurité. Le nombre de serveurs nécessaires ne croît pas avec le nombre de parties jouées.</p>
 <h3 id="fr-9">7. Nos limites</h3>
-<p>Notre principe est le suivant : certifier et garantir ce que nous livrons, tout en reconnaissant que des erreurs sont possibles et que le zéro risque n'existe pas. Un audit interne décrit l'état d'une version à un moment donné. Un parent peut aussi faire un choix différent : ouvrir la tranche adulte, partager le code ou installer plus tard une édition destinée à un public plus âgé. Ce choix lui appartient.</p>
+<p>Notre principe est le suivant : certifier et garantir ce que nous livrons, tout en reconnaissant que des erreurs sont possibles et que le zéro risque n'existe pas. Un audit interne décrit l'état d'une version à un moment donné. Les parents restent libres de choisir les contenus éducatifs utilisés par leurs enfants et de les accompagner pendant le jeu.</p>
 <p>— DATACOMSAT, DATACOMSAT
 DATACOMSAT</p></section>
 <ul class="backlinks">
