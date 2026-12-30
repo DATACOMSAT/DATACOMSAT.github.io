@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" translate="no" class="notranslate">
+
+<html class="notranslate" lang="en" translate="no">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index, follow">
-<meta name="google" content="notranslate">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; form-action 'none'; base-uri 'self'">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="DATACOMSAT Blog / Blog DATACOMSAT — publications on durable software, IT systems and AI, VerifyNet, Kimoop Lab and the 2027 resolutions. DATACOMSAT. All Rights Reserved.">
-<meta name="theme-color" content="#f7f5f0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="notranslate" name="google"/>
+<meta content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; form-action 'none'; base-uri 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="no-referrer" name="referrer"/>
+<meta content="DATACOMSAT Blog / Blog DATACOMSAT — publications on durable software, IT systems and AI, VerifyNet, Kimoop Lab and the 2027 resolutions. DATACOMSAT. All Rights Reserved." name="description"/>
+<meta content="#f7f5f0" name="theme-color"/>
 <title>Blog — DATACOMSAT</title>
-<link rel="icon" href="data:,">
-<link rel="canonical" href="https://datacomsat.com/blog/">
+<link href="data:," rel="icon"/>
+<link href="https://datacomsat.com/blog/" rel="canonical"/>
 <noscript><style>.fr{display:revert !important} .en{display:revert !important}</style></noscript>
 <style>
   :root{
@@ -326,194 +327,209 @@
     article.post{padding:22px 18px 26px}
   }
 </style>
-</head>
+<style>
+.lab-actions,.lab-intro-links{display:flex;flex-wrap:wrap;gap:10px 12px;margin:24px 0}
+.lab-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink)!important;text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.lab-btn:hover,.lab-btn:focus-visible{border-color:var(--accent);text-decoration:underline}
+.lab-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff!important}
+.lab-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.lab-cards.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lab-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0}
+.lab-card h3{margin:6px 0 10px;font-size:23px;line-height:1.25}
+.lab-card p{margin:0 0 14px;line-height:1.6}
+.lab-card .lab-meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0}
+.lab-card a.lab-more{display:inline-block;margin:4px 16px 4px 0;color:var(--accent);text-underline-offset:3px}
+.lab-contact{background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:24px;margin:32px 0}
+.lab-contact h2,.lab-contact h3{margin:0 0 10px}
+.lab-contact p{margin:0 0 14px;line-height:1.6}
+.lab-contact .lab-actions{margin-bottom:0}
+pre,table{max-width:100%}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+.policy{overflow-x:auto}
+@media(max-width:800px){.lab-cards,.lab-cards.three{grid-template-columns:1fr}.lab-card,.lab-contact{padding:18px}.lab-btn{width:100%}}
+@media print{.lab-actions{display:none}}
+</style></head>
 <body>
 <a class="skip" href="#main"><span class="en">Skip to content</span><span class="fr" lang="fr">Aller au contenu</span></a>
-
 <div class="top">
-  <div class="wrap">
-    <a class="wordmark" href="/" aria-label="DATACOMSAT">DATACOMSAT</a>
-    <nav class="nav" aria-label="Main / Principale">
-      <a href="/#thesis"><span class="en">Thesis</span><span class="fr" lang="fr">Thèse</span></a>
-      <a href="/#products"><span class="en">Products</span><span class="fr" lang="fr">Produits</span></a>
-      <a href="/#governance"><span class="en">Governance</span><span class="fr" lang="fr">Gouvernance</span></a>
-      <a href="/#contact"><span class="en">Contact</span><span class="fr" lang="fr">Contact</span></a>
-      <a class="sep" href="../blog/" aria-current="page">Blog</a>
-      <a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
-      <a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
-      <span class="langs" role="group" aria-label="Language / Langue">
-        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-set-lang="fr" lang="fr" aria-pressed="false">FR</button>
-      </span>
-    </nav>
-  </div>
+<div class="wrap">
+<a aria-label="DATACOMSAT" class="wordmark" href="/">DATACOMSAT</a>
+<nav aria-label="Main / Principale" class="nav">
+<a href="/#thesis"><span class="en">Thesis</span><span class="fr" lang="fr">Thèse</span></a>
+<a href="/#products"><span class="en">Products</span><span class="fr" lang="fr">Produits</span></a>
+<a href="/#governance"><span class="en">Governance</span><span class="fr" lang="fr">Gouvernance</span></a>
+<a href="/#contact"><span class="en">Contact</span><span class="fr" lang="fr">Contact</span></a>
+<a aria-current="page" class="sep" href="../blog/">Blog</a>
+<a href="/charter/"><span class="en">Charter</span><span class="fr" lang="fr">Charte</span></a>
+<a href="/approach/"><span class="en">Approach</span><span class="fr" lang="fr">Approche</span></a>
+<a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+<a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+<span aria-label="Language / Langue" class="langs" role="group">
+<button aria-pressed="true" data-set-lang="en" lang="en" type="button">EN</button>
+<button aria-pressed="false" data-set-lang="fr" lang="fr" type="button">FR</button>
+</span>
+</nav>
 </div>
-
+</div>
 <main id="main">
-
-<section class="blog-hero" aria-labelledby="h-blog">
-  <div class="wrap">
-    <p class="kicker"><span class="en">DATACOMSAT · Publications</span><span class="fr" lang="fr">DATACOMSAT · Publications</span></p>
-    <h1 id="h-blog">Blog</h1>
-    <p class="lead"><span class="en">The DATACOMSAT publications, reproduced verbatim from our LinkedIn page, newest first.</span><span class="fr" lang="fr">Les publications DATACOMSAT, reproduites à l’identique depuis notre page LinkedIn, de la plus récente à la plus ancienne.</span></p>
-  </div>
+<section aria-labelledby="h-blog" class="blog-hero">
+<div class="wrap">
+<p class="kicker"><span class="en">DATACOMSAT · Publications</span><span class="fr" lang="fr">DATACOMSAT · Publications</span></p>
+<h1 id="h-blog">Blog</h1>
+<p class="lead"><span class="en">The DATACOMSAT publications, reproduced verbatim from our LinkedIn page, newest first.</span><span class="fr" lang="fr">Les publications DATACOMSAT, reproduites à l’identique depuis notre page LinkedIn, de la plus récente à la plus ancienne.</span></p>
+</div>
 </section>
-
 <div class="blog">
 <div class="wrap blog-layout">
-
-<nav class="toc-box" aria-labelledby="h-toc">
-  <h2 id="h-toc"><span class="en">Contents</span><span class="fr" lang="fr">Sommaire</span></h2>
-  <ol>
-      <li><a href="#post-5"><span class="t-no">Publication 5 · English</span><span lang="en">A small goodwill gift for 2027: introducing Kimoop Lab (Android APK).</span></a></li>
-      <li><a href="#post-4"><span class="t-no">Publication 4 · English</span><span lang="en">Wishing you a steady, peaceful end of the year and a lucid, constructive 2027.</span></a></li>
-      <li><a href="#post-3"><span class="t-no">Publication 3 · English</span><span lang="en">Introducing VerifyNet v0.2.3🔘local, read-only security-posture diagnostics for #Windows and #Linux.</span></a></li>
-      <li><a href="#post-2"><span class="t-no">Publication 2 · Français</span><span lang="fr">Avant de parler de l’IA, parlons honnêtement des systèmes informatiques sous-jacents à cette IA.</span></a></li>
-      <li><a href="#post-1"><span class="t-no">Publication 1 · English</span><span lang="en">Why durable software matters more than loud software.</span></a></li>
-  </ol>
+<nav aria-labelledby="h-toc" class="toc-box">
+<h2 id="h-toc"><span class="en">Contents</span><span class="fr" lang="fr">Sommaire</span></h2>
+<ol>
+<li><a href="#post-5"><span class="t-no">Publication 5 · English</span><span lang="en">A small goodwill gift for 2027: introducing Kimoop Lab (Android APK).</span></a></li>
+<li><a href="#post-4"><span class="t-no">Publication 4 · English</span><span lang="en">Wishing you a steady, peaceful end of the year and a lucid, constructive 2027.</span></a></li>
+<li><a href="#post-3"><span class="t-no">Publication 3 · English</span><span lang="en">Introducing VerifyNet v0.2.3🔘local, read-only security-posture diagnostics for #Windows and #Linux.</span></a></li>
+<li><a href="#post-2"><span class="t-no">Publication 2 · Français</span><span lang="fr">Avant de parler de l’IA, parlons honnêtement des systèmes informatiques sous-jacents à cette IA.</span></a></li>
+<li><a href="#post-1"><span class="t-no">Publication 1 · English</span><span lang="en">Why durable software matters more than loud software.</span></a></li>
+</ol>
 </nav>
-
 <div class="posts">
-
-<article class="post" id="post-5" lang="en" aria-labelledby="post-5-title">
-  <p class="p-meta"><span>Publication 5 / 5</span><span class="lang-badge" lang="en">English</span></p>
-  <h2 id="post-5-title"><a class="anchor" href="#post-5">A small goodwill gift for 2027: introducing Kimoop Lab (Android APK).</a></h2>
-  <figure class="media"><video controls preload="metadata" playsinline width="1280" height="720" poster="../assets/kimoop-lab-poster.webp" aria-label="Kimoop Lab video preview"><source src="../assets/kimoop-lab-preview.mp4" type="video/mp4"></video></figure>
-  <div class="body">
-    <p>Serious engineering is not only about servers and security diagnostics it is also about how carefully we build tools for everyday people, families, and learners.</p>
-    <p>To mark the transition into 2027, we are sharing Kimoop Lab as an open goodwill gesture and an offline-first engineering showcase:</p>
-    <ul>
-      <li>100% offline-first: runs entirely on the device no account, no ads, no tracking, zero data collection.</li>
-      <li>Accessibility by design: engineered around strict WCAG 2.2 AAA contrast targets and Okabe-Ito color-blind-safe palettes.</li>
-      <li>Modular &amp; lightweight: packaged as a clean, standalone Android APK built to work anywhere, even without connectivity.</li>
-    </ul>
-    <p>Kimoop Lab is a living showcase built in a spirit of continuous evolution. Thank you sincerely to everyone who has already contributed ideas, perspective, and encouragement, and to all those who will share feedback, test, or help shape what comes next.</p>
-    <div class="links">
-      <p>Explore the showcase &amp; APK: <a href="https://github.com/DATACOMSAT/kimoop-lab-showcase" rel="noopener noreferrer">https://github.com/DATACOMSAT/kimoop-lab-showcase</a> ✅</p>
-      <p>More on our standards: <a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a> ⬅️</p>
-    </div>
-    <p>Wishing you an inspiring start to 2027.</p>
-    <p class="sign">— DATACOMSAT, DATACOMSAT</p>
-    <p class="tags">#KimoopLab #Android #Accessibility #WCAG #OfflineFirst #EdTech #NewYear2027 #DATACOMSAT</p>
-  </div>
-  <p class="permalink"><a href="#post-5">#Permalink 5</a></p>
+<article aria-labelledby="post-5-title" class="post" id="post-5" lang="en">
+<p class="p-meta"><span>Publication 5 / 5</span><span class="lang-badge" lang="en">English</span></p>
+<h2 id="post-5-title"><a class="anchor" href="#post-5">A small goodwill gift for 2027: introducing Kimoop Lab (Android APK).</a></h2>
+<figure class="media"><video aria-label="Kimoop Lab video preview" controls="" height="720" playsinline="" poster="../assets/kimoop-lab-poster.webp" preload="metadata" width="1280"><source src="../assets/kimoop-lab-preview.mp4" type="video/mp4"/></video></figure>
+<div class="body">
+<p>Serious engineering is not only about servers and security diagnostics it is also about how carefully we build tools for everyday people, families, and learners.</p>
+<p>To mark the transition into 2027, we are sharing Kimoop Lab as an open goodwill gesture and an offline-first engineering showcase:</p>
+<ul>
+<li>100% offline-first: runs entirely on the device no account, no ads, no tracking, zero data collection.</li>
+<li>Accessibility by design: engineered around strict WCAG 2.2 AAA contrast targets and Okabe-Ito color-blind-safe palettes.</li>
+<li>Modular &amp; lightweight: packaged as a clean, standalone Android APK built to work anywhere, even without connectivity.</li>
+</ul>
+<p>Kimoop Lab is a living showcase built in a spirit of continuous evolution. Thank you sincerely to everyone who has already contributed ideas, perspective, and encouragement, and to all those who will share feedback, test, or help shape what comes next.</p>
+<div class="links">
+<p>Explore the showcase &amp; APK: <a href="https://github.com/DATACOMSAT/kimoop-lab-showcase" rel="noopener noreferrer">https://github.com/DATACOMSAT/kimoop-lab-showcase</a> ✅</p>
+<p><strong>Update 30/12/2026:</strong> Kimoop Lab v0.3.6 is now the current release, following an internal red team audit and a counter-audit of the fixes. Children can start playing without a PIN; a parental PIN is required only for the adult age band. Release and signed checksums: <a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.6" rel="noopener noreferrer">https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.6</a></p>
+<p>More on our standards: <a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a> ⬅️</p>
+</div>
+<p>Wishing you an inspiring start to 2027.</p>
+<p class="sign">— DATACOMSAT, DATACOMSAT</p>
+<p class="tags">#KimoopLab #Android #Accessibility #WCAG #OfflineFirst #EdTech #NewYear2027 #DATACOMSAT</p>
+</div>
+<p class="permalink"><a href="#post-5">#Permalink 5</a></p>
 </article>
-
-<article class="post" id="post-4" lang="en" aria-labelledby="post-4-title">
-  <p class="p-meta"><span>Publication 4 / 5</span><span class="lang-badge" lang="en">English</span></p>
-  <h2 id="post-4-title"><a class="anchor" href="#post-4">Wishing you a steady, peaceful end of the year and a lucid, constructive 2027.</a></h2>
-  <figure class="media"><img src="../assets/blog-post4.webp" width="960" height="540" loading="lazy" decoding="async" alt="A stone lighthouse on a fortified sea wall at sunrise, under a partly cloudy winter sky over a calm sea."></figure>
-  <div class="body">
-    <p>The past year tested nearly every layer of our world: rapid technological acceleration, economic uncertainty, institutional strain, and crises that reminded us how fragile complex systems and human trust can be.</p>
-    <p>Stepping into 2027, our resolutions at DATACOMSAT are grounded in what endures through difficult periods:</p>
-    <ul>
-      <li>Clarity over hype: separating real engineering value from passing noise, in IT systems as in AI.</li>
-      <li>Respect for users: protecting privacy by design, minimizing data exposure, and keeping people in control of their own tools.</li>
-      <li>Pragmatic resilience: building software that works even when networks, budgets, or conditions are under pressure.</li>
-      <li>Human focus: remembering that behind every system, protocol, and institution are real people doing their best to move forward.</li>
-    </ul>
-    <p>Thank you to everyone engineers, decision-makers, partners, and readers who keeps raising the standard with quiet integrity. May 2027 bring health, clarity, and solid ground to you and those around you.</p>
-    <p class="sign">DATACOMSAT, DATACOMSAT</p>
-    <div class="links">
-      <p><a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a></p>
-    </div>
-    <p class="tags">#HappyNewYear2027 #Leadership #Technology #Resilience #Engineering #DATACOMSAT</p>
-  </div>
-  <p class="permalink"><a href="#post-4">#Permalink 4</a></p>
+<article aria-labelledby="post-4-title" class="post" id="post-4" lang="en">
+<p class="p-meta"><span>Publication 4 / 5</span><span class="lang-badge" lang="en">English</span></p>
+<h2 id="post-4-title"><a class="anchor" href="#post-4">Wishing you a steady, peaceful end of the year and a lucid, constructive 2027.</a></h2>
+<figure class="media"><img alt="A stone lighthouse on a fortified sea wall at sunrise, under a partly cloudy winter sky over a calm sea." decoding="async" height="540" loading="lazy" src="../assets/blog-post4.webp" width="960"/></figure>
+<div class="body">
+<p>The past year tested nearly every layer of our world: rapid technological acceleration, economic uncertainty, institutional strain, and crises that reminded us how fragile complex systems and human trust can be.</p>
+<p>Stepping into 2027, our resolutions at DATACOMSAT are grounded in what endures through difficult periods:</p>
+<ul>
+<li>Clarity over hype: separating real engineering value from passing noise, in IT systems as in AI.</li>
+<li>Respect for users: protecting privacy by design, minimizing data exposure, and keeping people in control of their own tools.</li>
+<li>Pragmatic resilience: building software that works even when networks, budgets, or conditions are under pressure.</li>
+<li>Human focus: remembering that behind every system, protocol, and institution are real people doing their best to move forward.</li>
+</ul>
+<p>Thank you to everyone engineers, decision-makers, partners, and readers who keeps raising the standard with quiet integrity. May 2027 bring health, clarity, and solid ground to you and those around you.</p>
+<p class="sign">DATACOMSAT, DATACOMSAT</p>
+<div class="links">
+<p><a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a></p>
+</div>
+<p class="tags">#HappyNewYear2027 #Leadership #Technology #Resilience #Engineering #DATACOMSAT</p>
+</div>
+<p class="permalink"><a href="#post-4">#Permalink 4</a></p>
 </article>
-
-<article class="post" id="post-3" lang="en" aria-labelledby="post-3-title">
-  <p class="p-meta"><span>Publication 3 / 5</span><span class="lang-badge" lang="en">English</span></p>
-  <h2 id="post-3-title"><a class="anchor" href="#post-3">Introducing VerifyNet v0.2.3🔘local, read-only security-posture diagnostics for #Windows and #Linux.</a></h2>
-  <figure class="media"><video controls preload="metadata" playsinline width="1280" height="720" poster="../assets/verifynet-poster.webp" aria-label="VerifyNet v0.2.3 video preview"><source src="../assets/verifynet-preview.mp4" type="video/mp4"></video></figure>
-  <div class="body">
-    <p>Checking the health and exposure of a workstation or network should not require creating an account, sending telemetry to an external server, or installing a heavy background agent.</p>
-    <p>#VerifyNet v0.2.3 was built around a strict set of verifiable engineering guarantees:</p>
-    <ul>
-      <li>100% local &amp; read-only: the interface runs exclusively on 127.0.0.1. Network checks execute only when you explicitly trigger them.</li>
-      <li>Zero telemetry, zero account: no tracking, no unsolicited outbound calls, no hidden data residue.</li>
-      <li>Verifiable binary-only distribution: 5 standalone Windows and Linux artifacts published with SHA256SUMS.txt.</li>
-      <li>Controlled encrypted backups: built-in AES-256-GCM / PBKDF2-SHA256 local backup and restore.</li>
-      <li>37 neutral official security portals included as static references.</li>
-    </ul>
-    <p>VerifyNet is released as freeware built to be inspected, verified, and used calmly on real machines.</p>
-    <div class="links">
-      <p>Download &amp; SHA-256 checksums: <a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3" rel="noopener noreferrer">https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3</a> ✅</p>
-      <p>Security posture &amp; documentation: <a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a> ⬅️</p>
-    </div>
-    <p class="tags">#Cybersecurity #LocalFirst #Freeware #DATACOMSAT #Internet #Network</p>
-  </div>
-  <p class="permalink"><a href="#post-3">#Permalink 3</a></p>
+<article aria-labelledby="post-3-title" class="post" id="post-3" lang="en">
+<p class="p-meta"><span>Publication 3 / 5</span><span class="lang-badge" lang="en">English</span></p>
+<h2 id="post-3-title"><a class="anchor" href="#post-3">Introducing VerifyNet v0.2.3🔘local, read-only security-posture diagnostics for #Windows and #Linux.</a></h2>
+<figure class="media"><video aria-label="VerifyNet v0.2.3 video preview" controls="" height="720" playsinline="" poster="../assets/verifynet-poster.webp" preload="metadata" width="1280"><source src="../assets/verifynet-preview.mp4" type="video/mp4"/></video></figure>
+<div class="body">
+<p>Checking the health and exposure of a workstation or network should not require creating an account, sending telemetry to an external server, or installing a heavy background agent.</p>
+<p>#VerifyNet v0.2.3 was built around a strict set of verifiable engineering guarantees:</p>
+<ul>
+<li>100% local &amp; read-only: the interface runs exclusively on 127.0.0.1. Network checks execute only when you explicitly trigger them.</li>
+<li>Zero telemetry, zero account: no tracking, no unsolicited outbound calls, no hidden data residue.</li>
+<li>Verifiable binary-only distribution: 5 standalone Windows and Linux artifacts published with SHA256SUMS.txt.</li>
+<li>Controlled encrypted backups: built-in AES-256-GCM / PBKDF2-SHA256 local backup and restore.</li>
+<li>37 neutral official security portals included as static references.</li>
+</ul>
+<p>VerifyNet is released as freeware built to be inspected, verified, and used calmly on real machines.</p>
+<div class="links">
+<p>Download &amp; SHA-256 checksums: <a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3" rel="noopener noreferrer">https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3</a> ✅</p>
+<p><strong>Update 30/12/2026:</strong> VerifyNet v0.2.4 is now the current release, following an internal red team audit and a counter-audit of the fixes. Earlier versions are obsolete. Release and signed checksums: <a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.4" rel="noopener noreferrer">https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.4</a></p>
+<p>Security posture &amp; documentation: <a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a> ⬅️</p>
+</div>
+<p class="tags">#Cybersecurity #LocalFirst #Freeware #DATACOMSAT #Internet #Network</p>
+</div>
+<p class="permalink"><a href="#post-3">#Permalink 3</a></p>
 </article>
-
-<article class="post" id="post-2" lang="fr" aria-labelledby="post-2-title">
-  <p class="p-meta"><span>Publication 2 / 5</span><span class="lang-badge" lang="fr">Français</span></p>
-  <h2 id="post-2-title"><a class="anchor" href="#post-2">Avant de parler de l’IA, parlons honnêtement des systèmes informatiques sous-jacents à cette IA.</a></h2>
-  <figure class="media"><img src="../assets/blog-post2.webp" width="960" height="540" loading="lazy" decoding="async" alt="A small brushed-aluminium module, an open brass compass and a navy cloth-bound notebook resting on a pale stone surface."></figure>
-  <div class="body">
-    <p>L’intelligence artificielle ouvre des possibilités extraordinaires, et les équipes d’IA sérieuses méritent une infrastructure solide, des limites de sécurité claires et une économie durable.</p>
-    <p>Pourtant, dans les entreprises, les institutions publiques et les équipes indépendantes, le plus grand risque opérationnel provient rarement d’un échec spectaculaire unique.</p>
-    <p>Cela vient de la complexité silencieuse :</p>
-    <ul>
-      <li>Collecte de données involontaire et résidus opérationnels restants.</li>
-      <li>Comptes cloud obligatoires pour les outils qui doivent fonctionner localement.</li>
-      <li>Dépendances fragiles de tiers empilées sur des environnements hérités.</li>
-    </ul>
-    <p>Séparer l’hygiène fondamentale des systèmes informatiques de l’adoption de l’IA n’est pas être prudent en soi c’est ce qui rend l’innovation durable, auditable et digne de confiance pour les opérateurs et les investisseurs.</p>
-    <p>L’exécution locale-d’abord, la conception sans télémétrie et les sauvegardes chiffrées contrôlées par l’utilisateur ne sont pas des idées rétro. Ils constituent la référence pour les logiciels résilients en 2027.</p>
-    <div class="links">
-      <p><a href="https://datacomsat.com/security/" rel="noopener noreferrer">https://datacomsat.com/security/</a></p>
-    </div>
-    <p class="tags">#InformationSecurity #EnterpriseIT #AIInfrastructure #DataPrivacy #EngineeringDiscipline</p>
-  </div>
-  <p class="permalink"><a href="#post-2">#Permalien 2</a></p>
+<article aria-labelledby="post-2-title" class="post" id="post-2" lang="fr">
+<p class="p-meta"><span>Publication 2 / 5</span><span class="lang-badge" lang="fr">Français</span></p>
+<h2 id="post-2-title"><a class="anchor" href="#post-2">Avant de parler de l’IA, parlons honnêtement des systèmes informatiques sous-jacents à cette IA.</a></h2>
+<figure class="media"><img alt="A small brushed-aluminium module, an open brass compass and a navy cloth-bound notebook resting on a pale stone surface." decoding="async" height="540" loading="lazy" src="../assets/blog-post2.webp" width="960"/></figure>
+<div class="body">
+<p>L’intelligence artificielle ouvre des possibilités extraordinaires, et les équipes d’IA sérieuses méritent une infrastructure solide, des limites de sécurité claires et une économie durable.</p>
+<p>Pourtant, dans les entreprises, les institutions publiques et les équipes indépendantes, le plus grand risque opérationnel provient rarement d’un échec spectaculaire unique.</p>
+<p>Cela vient de la complexité silencieuse :</p>
+<ul>
+<li>Collecte de données involontaire et résidus opérationnels restants.</li>
+<li>Comptes cloud obligatoires pour les outils qui doivent fonctionner localement.</li>
+<li>Dépendances fragiles de tiers empilées sur des environnements hérités.</li>
+</ul>
+<p>Séparer l’hygiène fondamentale des systèmes informatiques de l’adoption de l’IA n’est pas être prudent en soi c’est ce qui rend l’innovation durable, auditable et digne de confiance pour les opérateurs et les investisseurs.</p>
+<p>L’exécution locale-d’abord, la conception sans télémétrie et les sauvegardes chiffrées contrôlées par l’utilisateur ne sont pas des idées rétro. Ils constituent la référence pour les logiciels résilients en 2027.</p>
+<div class="links">
+<p><a href="https://datacomsat.com/security/" rel="noopener noreferrer">https://datacomsat.com/security/</a></p>
+</div>
+<p class="tags">#InformationSecurity #EnterpriseIT #AIInfrastructure #DataPrivacy #EngineeringDiscipline</p>
+</div>
+<p class="permalink"><a href="#post-2">#Permalien 2</a></p>
 </article>
-
-<article class="post" id="post-1" lang="en" aria-labelledby="post-1-title">
-  <p class="p-meta"><span>Publication 1 / 5</span><span class="lang-badge" lang="en">English</span></p>
-  <h2 id="post-1-title"><a class="anchor" href="#post-1">Why durable software matters more than loud software.</a></h2>
-  <figure class="media"><img src="../assets/blog-post1.webp" width="960" height="540" loading="lazy" decoding="async" alt="A long stone-and-steel bridge spanning a calm river at golden hour, its pier reflected in the water."></figure>
-  <div class="body">
-    <p>Every technology cycle produces a wave of tools built for demos, pitch decks, and rapid lock-in. Far fewer are built to still run cleanly five years from now on real infrastructure.</p>
-    <p>Most organizations do not operate on brand-new greenfield stacks. They run on decades of accumulated IT systems partially documented, mission-critical, and impossible to rebuild overnight.</p>
-    <p>At DATACOMSAT, our conviction is simple: serious engineering starts by respecting what already exists.</p>
-    <ul>
-      <li>Adapt to existing systems without breaking them.</li>
-      <li>Keep data local by default and avoid unintentional data residue.</li>
-      <li>Treat cloud infrastructure as a deliberate choice for continuity never as a forced dependency.</li>
-      <li>Build with capital discipline, verifiable deliverables, and long-term accountability.</li>
-    </ul>
-    <p>Progress does not require noise. It requires foundations that hold under real-world conditions.</p>
-    <div class="links">
-      <p><a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a></p>
-    </div>
-    <p class="tags">#SoftwareEngineering #Cybersecurity #LocalFirst #ITArchitecture #DATACOMSAT</p>
-  </div>
-  <p class="permalink"><a href="#post-1">#Permalink 1</a></p>
+<article aria-labelledby="post-1-title" class="post" id="post-1" lang="en">
+<p class="p-meta"><span>Publication 1 / 5</span><span class="lang-badge" lang="en">English</span></p>
+<h2 id="post-1-title"><a class="anchor" href="#post-1">Why durable software matters more than loud software.</a></h2>
+<figure class="media"><img alt="A long stone-and-steel bridge spanning a calm river at golden hour, its pier reflected in the water." decoding="async" height="540" loading="lazy" src="../assets/blog-post1.webp" width="960"/></figure>
+<div class="body">
+<p>Every technology cycle produces a wave of tools built for demos, pitch decks, and rapid lock-in. Far fewer are built to still run cleanly five years from now on real infrastructure.</p>
+<p>Most organizations do not operate on brand-new greenfield stacks. They run on decades of accumulated IT systems partially documented, mission-critical, and impossible to rebuild overnight.</p>
+<p>At DATACOMSAT, our conviction is simple: serious engineering starts by respecting what already exists.</p>
+<ul>
+<li>Adapt to existing systems without breaking them.</li>
+<li>Keep data local by default and avoid unintentional data residue.</li>
+<li>Treat cloud infrastructure as a deliberate choice for continuity never as a forced dependency.</li>
+<li>Build with capital discipline, verifiable deliverables, and long-term accountability.</li>
+</ul>
+<p>Progress does not require noise. It requires foundations that hold under real-world conditions.</p>
+<div class="links">
+<p><a href="https://datacomsat.com/" rel="noopener noreferrer">https://datacomsat.com/</a></p>
+</div>
+<p class="tags">#SoftwareEngineering #Cybersecurity #LocalFirst #ITArchitecture #DATACOMSAT</p>
+</div>
+<p class="permalink"><a href="#post-1">#Permalink 1</a></p>
 </article>
-
 </div>
 </div>
 </div>
-
 </main>
-
 <footer>
-  <div class="wrap">
-    <nav class="flinks" aria-label="Footer / Pied de page">
-      <a href="/"><span class="en">Home</span><span class="fr" lang="fr">Accueil</span></a>
-      <a href="../blog/" aria-current="page">Blog</a>
-      <a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
-      <a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
-      <a href="/.well-known/security.txt">security.txt</a>
-      <a href="https://github.com/DATACOMSAT" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/showcase/datacomsat" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://x.com/DATACOMSAT" rel="noopener noreferrer">X</a>
-    </nav>
-    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
-  </div>
+<div class="wrap">
+<nav aria-label="Footer / Pied de page" class="flinks">
+<a href="/"><span class="en">Home</span><span class="fr" lang="fr">Accueil</span></a>
+<a aria-current="page" href="../blog/">Blog</a>
+<a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+<a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+<a href="/charter/"><span class="en">Charter</span><span class="fr" lang="fr">Charte</span></a>
+<a href="/approach/"><span class="en">Approach</span><span class="fr" lang="fr">Approche</span></a>
+<a href="/#institutions"><span class="en">Investors, governments &amp; partners</span><span class="fr" lang="fr">Investisseurs, gouvernements et partenaires</span></a>
+<a href="/legal/"><span class="en">Legal notice</span><span class="fr" lang="fr">Mentions légales</span></a>
+<a href="/.well-known/security.txt">security.txt</a>
+<a href="https://github.com/DATACOMSAT" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/showcase/datacomsat" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://x.com/DATACOMSAT" rel="noopener noreferrer">X</a>
+</nav>
+<span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
+</div>
 </footer>
-
 <script>
 (function(){
   var root = document.documentElement;

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" translate="no" class="notranslate">
+
+<html class="notranslate" lang="en" translate="no">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index, follow">
-<meta name="google" content="notranslate">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="DATACOMSAT Security Policy / Politique de sécurité — coordinated vulnerability disclosure, safe harbour, engineering and infrastructure posture. DATACOMSAT. All Rights Reserved.">
-<meta name="theme-color" content="#f7f5f0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="notranslate" name="google"/>
+<meta content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<meta content="no-referrer" name="referrer"/>
+<meta content="DATACOMSAT Security Policy / Politique de sécurité — coordinated vulnerability disclosure, safe harbour, engineering and infrastructure posture. DATACOMSAT. All Rights Reserved." name="description"/>
+<meta content="#f7f5f0" name="theme-color"/>
 <title>Security Policy — DATACOMSAT</title>
-<link rel="icon" href="data:,">
-<link rel="canonical" href="https://datacomsat.com/security/">
+<link href="data:," rel="icon"/>
+<link href="https://datacomsat.com/security/" rel="canonical"/>
 <noscript><style>.fr{display:revert !important} .en{display:revert !important}</style></noscript>
 <style>
   :root{
@@ -285,363 +286,372 @@
   .nav a[aria-current="page"]{color:var(--accent)}
   .nav a[aria-current="page"]::after{transform:scaleX(1)}
 </style>
-</head>
+<style>
+.lab-actions,.lab-intro-links{display:flex;flex-wrap:wrap;gap:10px 12px;margin:24px 0}
+.lab-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink)!important;text-decoration:none;font-weight:600;font-size:15px;line-height:1.35}
+.lab-btn:hover,.lab-btn:focus-visible{border-color:var(--accent);text-decoration:underline}
+.lab-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff!important}
+.lab-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.lab-cards.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lab-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0}
+.lab-card h3{margin:6px 0 10px;font-size:23px;line-height:1.25}
+.lab-card p{margin:0 0 14px;line-height:1.6}
+.lab-card .lab-meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0}
+.lab-card a.lab-more{display:inline-block;margin:4px 16px 4px 0;color:var(--accent);text-underline-offset:3px}
+.lab-contact{background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:24px;margin:32px 0}
+.lab-contact h2,.lab-contact h3{margin:0 0 10px}
+.lab-contact p{margin:0 0 14px;line-height:1.6}
+.lab-contact .lab-actions{margin-bottom:0}
+pre,table{max-width:100%}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+.policy{overflow-x:auto}
+@media(max-width:800px){.lab-cards,.lab-cards.three{grid-template-columns:1fr}.lab-card,.lab-contact{padding:18px}.lab-btn{width:100%}}
+@media print{.lab-actions{display:none}}
+</style></head>
 <body>
 <a class="skip" href="#main"><span class="en">Skip to content</span><span class="fr" lang="fr">Aller au contenu</span></a>
-
 <div class="top">
-  <div class="wrap">
-    <a class="wordmark" href="/" aria-label="DATACOMSAT">DATACOMSAT</a>
-    <nav class="nav" aria-label="Main / Principale">
-      <a href="/#thesis"><span class="en">Thesis</span><span class="fr" lang="fr">Thèse</span></a>
-      <a href="/#products"><span class="en">Products</span><span class="fr" lang="fr">Produits</span></a>
-      <a href="/#governance"><span class="en">Governance</span><span class="fr" lang="fr">Gouvernance</span></a>
-      <a href="/#contact"><span class="en">Contact</span><span class="fr" lang="fr">Contact</span></a>
-      <a class="sep" href="/security/" aria-current="page"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
-      <a href="../blog/">Blog</a>
-      <a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
-      <span class="langs" role="group" aria-label="Language / Langue">
-        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-set-lang="fr" lang="fr" aria-pressed="false">FR</button>
-      </span>
-    </nav>
-  </div>
+<div class="wrap">
+<a aria-label="DATACOMSAT" class="wordmark" href="/">DATACOMSAT</a>
+<nav aria-label="Main / Principale" class="nav">
+<a href="/#thesis"><span class="en">Thesis</span><span class="fr" lang="fr">Thèse</span></a>
+<a href="/#products"><span class="en">Products</span><span class="fr" lang="fr">Produits</span></a>
+<a href="/#governance"><span class="en">Governance</span><span class="fr" lang="fr">Gouvernance</span></a>
+<a href="/#contact"><span class="en">Contact</span><span class="fr" lang="fr">Contact</span></a>
+<a href="/charter/"><span class="en">Charter</span><span class="fr" lang="fr">Charte</span></a>
+<a href="/approach/"><span class="en">Approach</span><span class="fr" lang="fr">Approche</span></a>
+<a aria-current="page" class="sep" href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+<a href="../blog/">Blog</a>
+<a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+<span aria-label="Language / Langue" class="langs" role="group">
+<button aria-pressed="true" data-set-lang="en" lang="en" type="button">EN</button>
+<button aria-pressed="false" data-set-lang="fr" lang="fr" type="button">FR</button>
+</span>
+</nav>
 </div>
-
+</div>
 <main id="main">
-
-<section class="policy-hero" aria-labelledby="h-policy">
-  <div class="wrap">
-    <p class="kicker"><span class="en">DATACOMSAT · Trust &amp; governance</span><span class="fr" lang="fr">DATACOMSAT · Confiance et gouvernance</span></p>
-    <h1 id="h-policy"><span class="en">Security Policy</span><span class="fr" lang="fr">Politique de sécurité</span></h1>
-    <p class="lead"><span class="en">Coordinated vulnerability disclosure, safe harbour and engineering posture.</span><span class="fr" lang="fr">Divulgation coordonnée des vulnérabilités, clause de protection et posture d’ingénierie.</span></p>
-  </div>
+<section aria-labelledby="h-policy" class="policy-hero">
+<div class="wrap">
+<p class="kicker"><span class="en">DATACOMSAT · Trust &amp; governance</span><span class="fr" lang="fr">DATACOMSAT · Confiance et gouvernance</span></p>
+<h1 id="h-policy"><span class="en">Security Policy</span><span class="fr" lang="fr">Politique de sécurité</span></h1>
+<p class="lead"><span class="en">Coordinated vulnerability disclosure, safe harbour and engineering posture.</span><span class="fr" lang="fr">Divulgation coordonnée des vulnérabilités, clause de protection et posture d’ingénierie.</span></p>
+</div>
 </section>
-
 <div class="policy">
 <div class="wrap">
-
 <!-- ======================= ENGLISH ======================= -->
 <section class="lang en" id="en" lang="en">
-  <div class="langtag">ENGLISH</div>
-  <h2>Security Policy &amp; Coordinated Vulnerability Disclosure</h2>
-  <p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 30 December 2026</span></p>
-
-  <div class="summary">
-    <h2>In short</h2>
-    <ul>
-      <li>Report vulnerabilities privately to <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
-      <li>Machine-readable contact: <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
-      <li>Acknowledgement target: 7 days</li>
-      <li>Good-faith research is welcome and will not be pursued</li>
-      <li>No denial of service, no destructive testing, no social engineering</li>
-      <li>Offline-first applications, no third-party trackers</li>
-    </ul>
-  </div>
-
-  <p class="toc"><strong>Contents:</strong>
-    <a href="#en-1">1. Reporting a vulnerability</a> · <a href="#en-2">2. Response targets</a> ·
+<div class="langtag">ENGLISH</div>
+<h2>Security Policy &amp; Coordinated Vulnerability Disclosure</h2>
+<p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 30 December 2026</span></p>
+<div class="summary">
+<h2>In short</h2>
+<ul>
+<li>Report vulnerabilities privately to <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
+<li>Machine-readable contact: <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
+<li>Acknowledgement target: 7 days</li>
+<li>Good-faith research is welcome and will not be pursued</li>
+<li>No denial of service, no destructive testing, no social engineering</li>
+<li>Offline-first applications, no third-party trackers</li>
+</ul>
+</div>
+<p class="toc"><strong>Contents:</strong>
+<a href="#en-1">1. Reporting a vulnerability</a> · <a href="#en-2">2. Response targets</a> ·
     <a href="#en-3">3. Scope</a> · <a href="#en-4">4. Safe harbour</a> ·
     <a href="#en-5">5. Engineering &amp; infrastructure posture</a> · <a href="#en-6">6. What we do not claim</a> ·
     <a href="#en-7">7. Changes</a> · <a href="#en-8">8. Contact</a>
-  </p>
-
-  <h3 id="en-1"><span class="n">1.</span>Reporting a vulnerability</h3>
-  <p>Please report suspected vulnerabilities <strong>privately</strong>. Do not open a public issue, pull request or social-media post before a fix is available.</p>
-  <ul>
-    <li><strong>E-mail:</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (preferred languages: French, English).</li>
-    <li><strong>GitHub:</strong> on the affected public repository of the <a href="https://github.com/DATACOMSAT">DATACOMSAT organisation</a>, use <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), where enabled. Each repository’s <code>SECURITY.md</code> states the channel for that project.</li>
-    <li><strong>Machine-readable:</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
-  </ul>
-  <p>Please include, where possible: the affected product, page or repository and version or commit; the type of issue; clear reproduction steps or a minimal proof of concept; the potential impact; and whether you wish to be credited.</p>
-  <p>Please do not include personal data of third parties in a report. If you encounter such data, stop, do not store or share it, and tell us where it was exposed.</p>
-
-  <h3 id="en-2"><span class="n">2.</span>Response targets</h3>
-  <p>These are targets, not contractual commitments. We keep reporters informed when a step takes longer.</p>
-  <table>
-    <thead><tr><th>Step</th><th>Target</th></tr></thead>
-    <tbody>
-      <tr><td>Acknowledgement of receipt</td><td>7 days</td></tr>
-      <tr><td>Initial assessment and severity triage</td><td>14 days</td></tr>
-      <tr><td>Fix or mitigation plan</td><td>90 days, depending on severity and complexity</td></tr>
-      <tr><td>Coordinated public disclosure</td><td>After the fix is available; earlier only by mutual agreement</td></tr>
-    </tbody>
-  </table>
-  <p>We credit reporters who wish to be credited.</p>
-
-  <h3 id="en-3"><span class="n">3.</span>Scope</h3>
-  <p><strong>In scope:</strong></p>
-  <ul>
-    <li>the website <code>https://datacomsat.com</code> and its published pages;</li>
-    <li>the public source repositories published by DATACOMSAT on GitHub;</li>
-    <li>applications distributed by DATACOMSAT.</li>
-  </ul>
-  <p><strong>Out of scope:</strong></p>
-  <ul>
-    <li>vulnerabilities in third-party platforms and providers (for example GitHub, the DNS/CDN provider or the mail provider): report them to those providers;</li>
-    <li>findings that require a device or account already compromised by the reporter;</li>
-    <li>missing security headers or best-practice notices without a demonstrated impact;</li>
-    <li>reports generated only by automated scanners, without manual verification.</li>
-  </ul>
-
-  <h3 id="en-4"><span class="n">4.</span>Safe harbour</h3>
-  <p>DATACOMSAT considers security research conducted <strong>in good faith and in accordance with this policy</strong> to be authorised, and will not initiate legal action against researchers who follow it. To stay within this safe harbour:</p>
-  <ul>
-    <li>test only systems and code listed as in scope, and only as far as needed to demonstrate the issue;</li>
-    <li>do not degrade or interrupt services: <strong>no denial-of-service or stress testing</strong>, no automated high-volume scanning;</li>
-    <li>no destructive testing: do not modify, delete or corrupt data, configuration or content;</li>
-    <li>do not access, copy or retain data that is not yours; stop at proof of existence;</li>
-    <li><strong>no social engineering</strong>, phishing or physical attacks against people;</li>
-    <li>do not use a finding for purposes other than reporting it, and do not disclose it publicly before coordinated disclosure;</li>
-    <li>comply with applicable law.</li>
-  </ul>
-  <p>If you are unsure whether a planned test is allowed, ask <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> first.</p>
-
-  <h3 id="en-5"><span class="n">5.</span>Engineering &amp; infrastructure posture</h3>
-  <p>The table lists controls and their status as observed on <strong>27 December 2026</strong> by public checks (HTTPS response headers, TLS handshake, public DNS). It is updated when the status changes.</p>
-  <table>
-    <thead><tr><th>Area</th><th>Control</th><th>Status (27 Dec 2026)</th></tr></thead>
-    <tbody>
-      <tr><td>Applications</td><td>Local-first / offline-first architecture: applications run locally on the device, without an account, without telemetry, and without unsolicited network access (in diagnostic tools, network checks occur only when explicitly triggered by the user; see the <a href="/privacy/">Privacy Policy</a>).</td><td><span class="status s-ok">Design principle</span></td></tr>
-      <tr><td>Applications &amp; site</td><td>No third-party analytics, advertising or tracking SDK in our applications or in the source of our pages. Pages are static HTML.</td><td><span class="status s-ok">Design principle</span></td></tr>
-      <tr><td>Transport</td><td>HTTP redirected to HTTPS (<code>301</code>).</td><td><span class="status s-ok">Active</span></td></tr>
-      <tr><td>Transport</td><td>TLS 1.2 and TLS 1.3 accepted.</td><td><span class="status s-ok">Active</span></td></tr>
-      <tr><td>Transport</td><td>HSTS: <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 days, without <code>preload</code>).</td><td><span class="status s-ok">Active</span></td></tr>
-      <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Active</span></td></tr>
-      <tr><td>DNS</td><td>DNSSEC: the zone is signed (DNSKEY published), but no DS record is published at the <code>.com</code> registry, so validating resolvers cannot yet authenticate the chain.</td><td><span class="status s-part">Partial</span></td></tr>
-      <tr><td>E-mail</td><td>SPF: <code>v=spf1 include:_spf.protonmail.ch -all</code> (strict fail).</td><td><span class="status s-ok">Published</span></td></tr>
-      <tr><td>E-mail</td><td>DKIM: RSA key published on <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Published</span></td></tr>
-      <tr><td>E-mail</td><td>DMARC: <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Published</span></td></tr>
-      <tr><td>Open-source showcase</td><td>Showcase tools are designed with zero external runtime dependencies (standard library only), automated tests, Semantic Versioning and contributions signed off under the Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Design principle</span></td></tr>
-    </tbody>
-  </table>
-
-  <h3 id="en-6"><span class="n">6.</span>What we do not claim</h3>
-  <ul>
-    <li>No independent third-party security audit or certification is claimed for this website or our applications.</li>
-    <li>Static checks and automated tests reduce risk; they do not prove the absence of vulnerabilities.</li>
-    <li>A control marked “partial” is not presented as complete until the missing step is in place.</li>
-  </ul>
-
-
-  <h3 id="en-transparency">Security &amp; transparency</h3>
-  <p class="meta"><span><strong>Updated:</strong> 30 December 2026</span></p>
-  <p>We publish what we test, what we fix and what remains open. On 30 December 2026 we released security-hardened versions of two applications after an <strong>internal red team audit</strong> and a counter-audit of the fixes. This is an internal audit, not an independent third-party audit.</p>
-  <h4>Our process</h4>
-  <ol>
-    <li><strong>Internal red team audit</strong> of the released build, with findings rated by severity.</li>
-    <li><strong>Fixes</strong>, each backed by automated regression tests.</li>
-    <li><strong>Counter-audit</strong> of the fixed build before publication.</li>
-    <li><strong>Signed release</strong>: the checksum list <code>SHA256SUMS.txt</code> is signed with an offline Ed25519 key.</li>
-    <li><strong>Public record</strong>: release notes, changelog, security policy and a GitHub security advisory per product, written as a coordinated disclosure. Detailed audit reports and proof-of-concept material stay private.</li>
-    <li><strong>Withdrawal</strong> of obsolete versions from public downloads.</li>
-  </ol>
-  <h4>Releases and advisories</h4>
-  <table>
-    <thead><tr><th>Product</th><th>Current release</th><th>Withdrawn</th><th>Advisory</th></tr></thead>
-    <tbody>
-      <tr><td>VerifyNet (Windows &amp; Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3">v0.2.3</a></td><td>v0.1.0 to v0.2.2</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
-      <tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4">v0.3.4</a></td><td>demo v0.3.1 and earlier builds</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
-    </tbody>
-  </table>
-  <h4>How to verify a download</h4>
-  <p>Download the files, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> and <code>datacomsat-release-ed25519.pub.pem</code> into one folder, then run:</p>
-  <pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
+</p>
+<h3 id="en-1"><span class="n">1.</span>Reporting a vulnerability</h3>
+<p>Please report suspected vulnerabilities <strong>privately</strong>. Do not open a public issue, pull request or social-media post before a fix is available.</p>
+<ul>
+<li><strong>E-mail:</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (preferred languages: French, English).</li>
+<li><strong>GitHub:</strong> on the affected public repository of the <a href="https://github.com/DATACOMSAT">DATACOMSAT organisation</a>, use <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), where enabled. Each repository’s <code>SECURITY.md</code> states the channel for that project.</li>
+<li><strong>Machine-readable:</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
+</ul>
+<p>Please include, where possible: the affected product, page or repository and version or commit; the type of issue; clear reproduction steps or a minimal proof of concept; the potential impact; and whether you wish to be credited.</p>
+<p>Please do not include personal data of third parties in a report. If you encounter such data, stop, do not store or share it, and tell us where it was exposed.</p>
+<h3 id="en-2"><span class="n">2.</span>Response targets</h3>
+<p>These are targets, not contractual commitments. We keep reporters informed when a step takes longer.</p>
+<table>
+<thead><tr><th>Step</th><th>Target</th></tr></thead>
+<tbody>
+<tr><td>Acknowledgement of receipt</td><td>7 days</td></tr>
+<tr><td>Initial assessment and severity triage</td><td>14 days</td></tr>
+<tr><td>Fix or mitigation plan</td><td>90 days, depending on severity and complexity</td></tr>
+<tr><td>Coordinated public disclosure</td><td>After the fix is available; earlier only by mutual agreement</td></tr>
+</tbody>
+</table>
+<p>We credit reporters who wish to be credited.</p>
+<h3 id="en-3"><span class="n">3.</span>Scope</h3>
+<p><strong>In scope:</strong></p>
+<ul>
+<li>the website <code>https://datacomsat.com</code> and its published pages;</li>
+<li>the public source repositories published by DATACOMSAT on GitHub;</li>
+<li>applications distributed by DATACOMSAT.</li>
+</ul>
+<p><strong>Out of scope:</strong></p>
+<ul>
+<li>vulnerabilities in third-party platforms and providers (for example GitHub, the DNS/CDN provider or the mail provider): report them to those providers;</li>
+<li>findings that require a device or account already compromised by the reporter;</li>
+<li>missing security headers or best-practice notices without a demonstrated impact;</li>
+<li>reports generated only by automated scanners, without manual verification.</li>
+</ul>
+<h3 id="en-4"><span class="n">4.</span>Safe harbour</h3>
+<p>DATACOMSAT considers security research conducted <strong>in good faith and in accordance with this policy</strong> to be authorised, and will not initiate legal action against researchers who follow it. To stay within this safe harbour:</p>
+<ul>
+<li>test only systems and code listed as in scope, and only as far as needed to demonstrate the issue;</li>
+<li>do not degrade or interrupt services: <strong>no denial-of-service or stress testing</strong>, no automated high-volume scanning;</li>
+<li>no destructive testing: do not modify, delete or corrupt data, configuration or content;</li>
+<li>do not access, copy or retain data that is not yours; stop at proof of existence;</li>
+<li><strong>no social engineering</strong>, phishing or physical attacks against people;</li>
+<li>do not use a finding for purposes other than reporting it, and do not disclose it publicly before coordinated disclosure;</li>
+<li>comply with applicable law.</li>
+</ul>
+<p>If you are unsure whether a planned test is allowed, ask <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> first.</p>
+<h3 id="en-5"><span class="n">5.</span>Engineering &amp; infrastructure posture</h3>
+<p>The table lists controls and their status as observed on <strong>27 December 2026</strong> by public checks (HTTPS response headers, TLS handshake, public DNS). It is updated when the status changes.</p>
+<table>
+<thead><tr><th>Area</th><th>Control</th><th>Status (27 Dec 2026)</th></tr></thead>
+<tbody>
+<tr><td>Applications</td><td>Local-first / offline-first architecture: applications run locally on the device, without an account, without telemetry, and without unsolicited network access (in diagnostic tools, network checks occur only when explicitly triggered by the user; see the <a href="/privacy/">Privacy Policy</a>).</td><td><span class="status s-ok">Design principle</span></td></tr>
+<tr><td>Applications &amp; site</td><td>No third-party analytics, advertising or tracking SDK in our applications or in the source of our pages. Pages are static HTML.</td><td><span class="status s-ok">Design principle</span></td></tr>
+<tr><td>Transport</td><td>HTTP redirected to HTTPS (<code>301</code>).</td><td><span class="status s-ok">Active</span></td></tr>
+<tr><td>Transport</td><td>TLS 1.2 and TLS 1.3 accepted.</td><td><span class="status s-ok">Active</span></td></tr>
+<tr><td>Transport</td><td>HSTS: <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 days, without <code>preload</code>).</td><td><span class="status s-ok">Active</span></td></tr>
+<tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Active</span></td></tr>
+<tr><td>DNS</td><td>DNSSEC: the zone is signed (DNSKEY published), but no DS record is published at the <code>.com</code> registry, so validating resolvers cannot yet authenticate the chain.</td><td><span class="status s-part">Partial</span></td></tr>
+<tr><td>E-mail</td><td>SPF: <code>v=spf1 include:_spf.protonmail.ch -all</code> (strict fail).</td><td><span class="status s-ok">Published</span></td></tr>
+<tr><td>E-mail</td><td>DKIM: RSA key published on <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Published</span></td></tr>
+<tr><td>E-mail</td><td>DMARC: <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Published</span></td></tr>
+<tr><td>Open-source showcase</td><td>Showcase tools are designed with zero external runtime dependencies (standard library only), automated tests, Semantic Versioning and contributions signed off under the Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Design principle</span></td></tr>
+</tbody>
+</table>
+<h3 id="en-6"><span class="n">6.</span>What we do not claim</h3>
+<ul>
+<li>No independent third-party security audit or certification is claimed for this website or our applications.</li>
+<li>Static checks and automated tests reduce risk; they do not prove the absence of vulnerabilities.</li>
+<li>A control marked “partial” is not presented as complete until the missing step is in place.</li>
+</ul>
+<h3 id="en-transparency">Security &amp; transparency</h3>
+<p class="meta"><span><strong>Updated:</strong> 30 December 2026</span></p>
+<p>We publish what we test, what we fix and what remains open. On 30 December 2026 we released security-hardened versions of two applications after an <strong>internal red team audit</strong> and a counter-audit of the fixes. This is an internal audit, not an independent third-party audit.</p>
+<h4>Our process</h4>
+<ol>
+<li><strong>Internal red team audit</strong> of the released build, with findings rated by severity.</li>
+<li><strong>Fixes</strong>, each backed by automated regression tests.</li>
+<li><strong>Counter-audit</strong> of the fixed build before publication.</li>
+<li><strong>Signed release</strong>: the checksum list <code>SHA256SUMS.txt</code> is signed with an offline Ed25519 key.</li>
+<li><strong>Public record</strong>: release notes, changelog, security policy and a GitHub security advisory per product, written as a coordinated disclosure. Detailed audit reports and proof-of-concept material stay private.</li>
+<li><strong>Obsolete versions</strong>: the oldest releases have been withdrawn. VerifyNet v0.2.3 and Kimoop Lab v0.3.4 remain available as archives and are marked as superseded.</li>
+</ol>
+<h4>Releases and advisories</h4>
+<table>
+<thead><tr><th>Product</th><th>Current release</th><th>Obsolete</th><th>Advisory</th></tr></thead>
+<tbody>
+<tr><td>VerifyNet (Windows &amp; Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.4">v0.2.4</a></td><td>v0.1.0 to v0.2.3</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
+<tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.6">v0.3.6</a></td><td>v0.3.4 and earlier builds</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
+</tbody>
+</table>
+<h4>How to verify a download</h4>
+<p>Download the files, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> and <code>datacomsat-release-ed25519.pub.pem</code> into one folder, then run:</p>
+<pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
 # expected: Signature Verified Successfully
 sha256sum -c SHA256SUMS.txt</code></pre>
-  <p><strong>Release public key</strong> (Ed25519):</p>
-  <pre><code>-----BEGIN PUBLIC KEY-----
+<p><strong>Release public key</strong> (Ed25519):</p>
+<pre><code>-----BEGIN PUBLIC KEY-----
 MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 -----END PUBLIC KEY-----</code></pre>
-  <p>Fingerprint (SHA-256 of the PEM file): <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
-  <h4>Notes</h4>
-  <ul>
-    <li>A small number of low-severity hardening items are scheduled for the next release.</li>
-    <li>Windows binaries are not yet Authenticode-signed; verify with the published SHA-256 + Ed25519 signature.</li>
-  </ul>
-
-  <h3 id="en-7"><span class="n">7.</span>Changes</h3>
-  <p>This policy may be updated. The “Last updated” date changes with each revision. The <code>Expires</code> field of <code>security.txt</code> is reviewed before it lapses.</p>
-
-  <h3 id="en-8"><span class="n">8.</span>Contact</h3>
-  <p>Security reports: <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Other questions: <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
-  <p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
+<p>Fingerprint (SHA-256 of the PEM file): <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
+<h4>Notes</h4>
+<ul>
+<li>A small number of low-severity hardening items are scheduled for the next release.</li>
+<li>Windows binaries are not yet Authenticode-signed; verify with the published SHA-256 + Ed25519 signature.</li>
+</ul>
+<h4>Vulnerability management</h4>
+<ul>
+<li>We receive security reports at <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>, in French or English.</li>
+<li>We acknowledge receipt, assess severity and prepare a fix. The response targets above are goals.</li>
+<li>When a fix is available, we publish an advisory stating the affected versions, the fixed version and what users should do.</li>
+<li>Where applicable law requires it, we report actively exploited vulnerabilities and severe incidents to the competent authorities.</li>
+<li>No software is free of risk. Our checks reduce risk without proving the absence of vulnerabilities.</li>
+</ul>
+<h3 id="en-7"><span class="n">7.</span>Changes</h3>
+<p>This policy may be updated. The “Last updated” date changes with each revision. The <code>Expires</code> field of <code>security.txt</code> is reviewed before it lapses.</p>
+<h3 id="en-8"><span class="n">8.</span>Contact</h3>
+<p>Security reports: <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Other questions: <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
+<p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
 </section>
-
-
 <!-- ======================= FRANÇAIS ======================= -->
 <section class="lang fr" id="fr" lang="fr">
-  <div class="langtag">FRANÇAIS</div>
-  <h2>Politique de sécurité et divulgation coordonnée des vulnérabilités</h2>
-  <p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 27 décembre 2026</span></p>
-
-  <div class="summary">
-    <h2>En bref</h2>
-    <ul>
-      <li>Signalez les vulnérabilités de façon privée à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
-      <li>Contact lisible par machine : <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
-      <li>Objectif d’accusé de réception : 7 jours</li>
-      <li>La recherche de bonne foi est bienvenue et ne fera l’objet d’aucune poursuite</li>
-      <li>Pas de déni de service, pas de test destructif, pas d’ingénierie sociale</li>
-      <li>Applications « offline-first », sans traceur tiers</li>
-    </ul>
-  </div>
-
-  <p class="toc"><strong>Sommaire :</strong>
-    <a href="#fr-1">1. Signaler une vulnérabilité</a> · <a href="#fr-2">2. Délais de réponse visés</a> ·
+<div class="langtag">FRANÇAIS</div>
+<h2>Politique de sécurité et divulgation coordonnée des vulnérabilités</h2>
+<p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 30 décembre 2026</span></p>
+<div class="summary">
+<h2>En bref</h2>
+<ul>
+<li>Signalez les vulnérabilités de façon privée à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a></li>
+<li>Contact lisible par machine : <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116)</li>
+<li>Objectif d’accusé de réception : 7 jours</li>
+<li>La recherche de bonne foi est bienvenue et ne fera l’objet d’aucune poursuite</li>
+<li>Pas de déni de service, pas de test destructif, pas d’ingénierie sociale</li>
+<li>Applications « offline-first », sans traceur tiers</li>
+</ul>
+</div>
+<p class="toc"><strong>Sommaire :</strong>
+<a href="#fr-1">1. Signaler une vulnérabilité</a> · <a href="#fr-2">2. Délais de réponse visés</a> ·
     <a href="#fr-3">3. Périmètre</a> · <a href="#fr-4">4. Clause de protection (« safe harbour »)</a> ·
     <a href="#fr-5">5. Posture d’ingénierie et d’infrastructure</a> · <a href="#fr-6">6. Ce que nous n’affirmons pas</a> ·
     <a href="#fr-7">7. Modifications</a> · <a href="#fr-8">8. Contact</a>
-  </p>
-
-  <h3 id="fr-1"><span class="n">1.</span>Signaler une vulnérabilité</h3>
-  <p>Merci de signaler les vulnérabilités suspectées de façon <strong>privée</strong>. N’ouvrez pas d’issue publique, de pull request ou de publication sur les réseaux sociaux avant qu’un correctif soit disponible.</p>
-  <ul>
-    <li><strong>E-mail :</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (langues préférées : français, anglais).</li>
-    <li><strong>GitHub :</strong> sur le dépôt public concerné de l’<a href="https://github.com/DATACOMSAT">organisation DATACOMSAT</a>, utilisez <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), lorsqu’il est activé. Le fichier <code>SECURITY.md</code> de chaque dépôt précise le canal propre au projet.</li>
-    <li><strong>Lisible par machine :</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
-  </ul>
-  <p>Indiquez si possible : le produit, la page ou le dépôt concerné et la version ou le commit ; le type de problème ; des étapes de reproduction claires ou une preuve de concept minimale ; l’impact potentiel ; et si vous souhaitez être crédité.</p>
-  <p>N’incluez pas de données personnelles de tiers dans un signalement. Si vous rencontrez de telles données, arrêtez-vous, ne les conservez pas, ne les partagez pas, et indiquez-nous où elles étaient exposées.</p>
-
-  <h3 id="fr-2"><span class="n">2.</span>Délais de réponse visés</h3>
-  <p>Il s’agit d’objectifs, non d’engagements contractuels. Nous tenons les personnes à l’origine d’un signalement informées lorsqu’une étape prend plus de temps.</p>
-  <table>
-    <thead><tr><th>Étape</th><th>Objectif</th></tr></thead>
-    <tbody>
-      <tr><td>Accusé de réception</td><td>7 jours</td></tr>
-      <tr><td>Première évaluation et qualification de la gravité</td><td>14 jours</td></tr>
-      <tr><td>Correctif ou plan de mitigation</td><td>90 jours, selon la gravité et la complexité</td></tr>
-      <tr><td>Divulgation publique coordonnée</td><td>Après disponibilité du correctif ; plus tôt uniquement d’un commun accord</td></tr>
-    </tbody>
-  </table>
-  <p>Nous créditons les personnes qui le souhaitent.</p>
-
-  <h3 id="fr-3"><span class="n">3.</span>Périmètre</h3>
-  <p><strong>Dans le périmètre :</strong></p>
-  <ul>
-    <li>le site <code>https://datacomsat.com</code> et ses pages publiées ;</li>
-    <li>les dépôts de code publics publiés par DATACOMSAT sur GitHub ;</li>
-    <li>les applications distribuées par DATACOMSAT.</li>
-  </ul>
-  <p><strong>Hors périmètre :</strong></p>
-  <ul>
-    <li>les vulnérabilités des plateformes et prestataires tiers (par exemple GitHub, le fournisseur DNS/CDN ou le fournisseur de messagerie) : signalez-les à ces prestataires ;</li>
-    <li>les constats qui nécessitent un appareil ou un compte déjà compromis par la personne qui teste ;</li>
-    <li>l’absence d’en-têtes de sécurité ou les remarques de bonnes pratiques sans impact démontré ;</li>
-    <li>les signalements issus uniquement d’outils automatisés, sans vérification manuelle.</li>
-  </ul>
-
-  <h3 id="fr-4"><span class="n">4.</span>Clause de protection (« safe harbour »)</h3>
-  <p>DATACOMSAT considère comme autorisée la recherche en sécurité menée <strong>de bonne foi et conformément à cette politique</strong>, et n’engagera pas de procédure contre les chercheurs qui la respectent. Pour rester dans ce cadre :</p>
-  <ul>
-    <li>testez uniquement les systèmes et le code listés dans le périmètre, et seulement autant que nécessaire pour démontrer le problème ;</li>
-    <li>ne dégradez ni n’interrompez les services : <strong>aucun déni de service ni test de charge</strong>, aucun scan automatisé à fort volume ;</li>
-    <li>aucun test destructif : ne modifiez, ne supprimez ni n’altérez de données, de configuration ou de contenu ;</li>
-    <li>n’accédez pas à des données qui ne vous appartiennent pas, ne les copiez pas et ne les conservez pas ; arrêtez-vous à la preuve d’existence ;</li>
-    <li><strong>aucune ingénierie sociale</strong>, aucun hameçonnage ni aucune attaque physique contre des personnes ;</li>
-    <li>n’utilisez pas une vulnérabilité à d’autres fins que son signalement, et ne la divulguez pas publiquement avant la divulgation coordonnée ;</li>
-    <li>respectez la loi applicable.</li>
-  </ul>
-  <p>En cas de doute sur un test envisagé, demandez d’abord à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>.</p>
-
-  <h3 id="fr-5"><span class="n">5.</span>Posture d’ingénierie et d’infrastructure</h3>
-  <p>Le tableau liste les mesures et leur état observé le <strong>27 décembre 2026</strong> par des vérifications publiques (en-têtes de réponse HTTPS, négociation TLS, DNS public). Il est mis à jour lorsque l’état change.</p>
-  <table>
-    <thead><tr><th>Domaine</th><th>Mesure</th><th>État (27 déc. 2026)</th></tr></thead>
-    <tbody>
-      <tr><td>Applications</td><td>Architecture « local-first » / « offline-first » : les applications s’exécutent localement sur l’appareil, sans compte, sans télémétrie et sans appel réseau non sollicité (dans les outils de diagnostic, toute vérification réseau n’a lieu qu’à l’initiative explicite de l’utilisateur ; voir la <a href="/privacy/">politique de confidentialité</a>).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
-      <tr><td>Applications et site</td><td>Aucun SDK tiers d’analyse, de publicité ou de pistage dans nos applications ni dans le code source de nos pages. Les pages sont en HTML statique.</td><td><span class="status s-ok">Principe de conception</span></td></tr>
-      <tr><td>Transport</td><td>Redirection de HTTP vers HTTPS (<code>301</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
-      <tr><td>Transport</td><td>TLS 1.2 et TLS 1.3 acceptés.</td><td><span class="status s-ok">Actif</span></td></tr>
-      <tr><td>Transport</td><td>HSTS : <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 jours, sans <code>preload</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
-      <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Actif</span></td></tr>
-      <tr><td>DNS</td><td>DNSSEC : la zone est signée (DNSKEY publiée), mais aucun enregistrement DS n’est publié auprès du registre <code>.com</code> ; les résolveurs validants ne peuvent donc pas encore authentifier la chaîne.</td><td><span class="status s-part">Partiel</span></td></tr>
-      <tr><td>E-mail</td><td>SPF : <code>v=spf1 include:_spf.protonmail.ch -all</code> (échec strict).</td><td><span class="status s-ok">Publié</span></td></tr>
-      <tr><td>E-mail</td><td>DKIM : clé RSA publiée sur <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
-      <tr><td>E-mail</td><td>DMARC : <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
-      <tr><td>Vitrine open source</td><td>Les outils vitrines sont conçus sans dépendance externe à l’exécution (bibliothèque standard uniquement), avec tests automatisés, versionnement sémantique (SemVer) et contributions signées selon le Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
-    </tbody>
-  </table>
-
-  <h3 id="fr-6"><span class="n">6.</span>Ce que nous n’affirmons pas</h3>
-  <ul>
-    <li>Aucun audit de sécurité ni aucune certification par un tiers indépendant n’est revendiqué pour ce site ou nos applications.</li>
-    <li>Les vérifications statiques et les tests automatisés réduisent le risque ; ils ne prouvent pas l’absence de vulnérabilités.</li>
-    <li>Une mesure marquée « partiel » n’est pas présentée comme complète tant que l’étape manquante n’est pas en place.</li>
-  </ul>
-
-
-  <h3 id="fr-transparency">Sécurité et transparence</h3>
-  <p class="meta"><span><strong>Mise à jour :</strong> 30 décembre 2026</span></p>
-  <p>Nous publions ce que nous testons, ce que nous corrigeons et ce qui reste ouvert. Le 30 décembre 2026, nous avons publié des versions renforcées de deux applications, après un <strong>audit interne par notre équipe Red Team</strong> et un contre-audit des correctifs. Il s’agit d’un audit interne, et non d’un audit indépendant réalisé par un tiers.</p>
-  <h4>Notre processus</h4>
-  <ol>
-    <li><strong>Audit interne Red Team</strong> de la version publiée, avec des constats classés par gravité.</li>
-    <li><strong>Correctifs</strong>, chacun appuyé par des tests de non-régression automatisés.</li>
-    <li><strong>Contre-audit</strong> de la version corrigée avant publication.</li>
-    <li><strong>Version signée</strong> : la liste d’empreintes <code>SHA256SUMS.txt</code> est signée avec une clé Ed25519 hors ligne.</li>
-    <li><strong>Trace publique</strong> : notes de version, journal des modifications, politique de sécurité et un avis de sécurité GitHub par produit, sous forme de divulgation coordonnée. Les rapports d’audit détaillés et les preuves de concept restent privés.</li>
-    <li><strong>Retrait</strong> des versions obsolètes des téléchargements publics.</li>
-  </ol>
-  <h4>Versions et avis de sécurité</h4>
-  <table>
-    <thead><tr><th>Produit</th><th>Version actuelle</th><th>Retirées</th><th>Avis</th></tr></thead>
-    <tbody>
-      <tr><td>VerifyNet (Windows et Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3">v0.2.3</a></td><td>v0.1.0 à v0.2.2</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
-      <tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4">v0.3.4</a></td><td>démo v0.3.1 et versions antérieures</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
-    </tbody>
-  </table>
-  <h4>Vérifier un téléchargement</h4>
-  <p>Placez les fichiers, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> et <code>datacomsat-release-ed25519.pub.pem</code> dans un même dossier, puis exécutez :</p>
-  <pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
+</p>
+<h3 id="fr-1"><span class="n">1.</span>Signaler une vulnérabilité</h3>
+<p>Merci de signaler les vulnérabilités suspectées de façon <strong>privée</strong>. N’ouvrez pas d’issue publique, de pull request ou de publication sur les réseaux sociaux avant qu’un correctif soit disponible.</p>
+<ul>
+<li><strong>E-mail :</strong> <a href="mailto:security@datacomsat.com">security@datacomsat.com</a> (langues préférées : français, anglais).</li>
+<li><strong>GitHub :</strong> sur le dépôt public concerné de l’<a href="https://github.com/DATACOMSAT">organisation DATACOMSAT</a>, utilisez <strong>Security → Advisories → Report a vulnerability</strong> (Private Vulnerability Reporting), lorsqu’il est activé. Le fichier <code>SECURITY.md</code> de chaque dépôt précise le canal propre au projet.</li>
+<li><strong>Lisible par machine :</strong> <a href="https://datacomsat.com/.well-known/security.txt">https://datacomsat.com/.well-known/security.txt</a>.</li>
+</ul>
+<p>Indiquez si possible : le produit, la page ou le dépôt concerné et la version ou le commit ; le type de problème ; des étapes de reproduction claires ou une preuve de concept minimale ; l’impact potentiel ; et si vous souhaitez être crédité.</p>
+<p>N’incluez pas de données personnelles de tiers dans un signalement. Si vous rencontrez de telles données, arrêtez-vous, ne les conservez pas, ne les partagez pas, et indiquez-nous où elles étaient exposées.</p>
+<h3 id="fr-2"><span class="n">2.</span>Délais de réponse visés</h3>
+<p>Il s’agit d’objectifs, non d’engagements contractuels. Nous tenons les personnes à l’origine d’un signalement informées lorsqu’une étape prend plus de temps.</p>
+<table>
+<thead><tr><th>Étape</th><th>Objectif</th></tr></thead>
+<tbody>
+<tr><td>Accusé de réception</td><td>7 jours</td></tr>
+<tr><td>Première évaluation et qualification de la gravité</td><td>14 jours</td></tr>
+<tr><td>Correctif ou plan de mitigation</td><td>90 jours, selon la gravité et la complexité</td></tr>
+<tr><td>Divulgation publique coordonnée</td><td>Après disponibilité du correctif ; plus tôt uniquement d’un commun accord</td></tr>
+</tbody>
+</table>
+<p>Nous créditons les personnes qui le souhaitent.</p>
+<h3 id="fr-3"><span class="n">3.</span>Périmètre</h3>
+<p><strong>Dans le périmètre :</strong></p>
+<ul>
+<li>le site <code>https://datacomsat.com</code> et ses pages publiées ;</li>
+<li>les dépôts de code publics publiés par DATACOMSAT sur GitHub ;</li>
+<li>les applications distribuées par DATACOMSAT.</li>
+</ul>
+<p><strong>Hors périmètre :</strong></p>
+<ul>
+<li>les vulnérabilités des plateformes et prestataires tiers (par exemple GitHub, le fournisseur DNS/CDN ou le fournisseur de messagerie) : signalez-les à ces prestataires ;</li>
+<li>les constats qui nécessitent un appareil ou un compte déjà compromis par la personne qui teste ;</li>
+<li>l’absence d’en-têtes de sécurité ou les remarques de bonnes pratiques sans impact démontré ;</li>
+<li>les signalements issus uniquement d’outils automatisés, sans vérification manuelle.</li>
+</ul>
+<h3 id="fr-4"><span class="n">4.</span>Clause de protection (« safe harbour »)</h3>
+<p>DATACOMSAT considère comme autorisée la recherche en sécurité menée <strong>de bonne foi et conformément à cette politique</strong>, et n’engagera pas de procédure contre les chercheurs qui la respectent. Pour rester dans ce cadre :</p>
+<ul>
+<li>testez uniquement les systèmes et le code listés dans le périmètre, et seulement autant que nécessaire pour démontrer le problème ;</li>
+<li>ne dégradez ni n’interrompez les services : <strong>aucun déni de service ni test de charge</strong>, aucun scan automatisé à fort volume ;</li>
+<li>aucun test destructif : ne modifiez, ne supprimez ni n’altérez de données, de configuration ou de contenu ;</li>
+<li>n’accédez pas à des données qui ne vous appartiennent pas, ne les copiez pas et ne les conservez pas ; arrêtez-vous à la preuve d’existence ;</li>
+<li><strong>aucune ingénierie sociale</strong>, aucun hameçonnage ni aucune attaque physique contre des personnes ;</li>
+<li>n’utilisez pas une vulnérabilité à d’autres fins que son signalement, et ne la divulguez pas publiquement avant la divulgation coordonnée ;</li>
+<li>respectez la loi applicable.</li>
+</ul>
+<p>En cas de doute sur un test envisagé, demandez d’abord à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>.</p>
+<h3 id="fr-5"><span class="n">5.</span>Posture d’ingénierie et d’infrastructure</h3>
+<p>Le tableau liste les mesures et leur état observé le <strong>27 décembre 2026</strong> par des vérifications publiques (en-têtes de réponse HTTPS, négociation TLS, DNS public). Il est mis à jour lorsque l’état change.</p>
+<table>
+<thead><tr><th>Domaine</th><th>Mesure</th><th>État (27 déc. 2026)</th></tr></thead>
+<tbody>
+<tr><td>Applications</td><td>Architecture « local-first » / « offline-first » : les applications s’exécutent localement sur l’appareil, sans compte, sans télémétrie et sans appel réseau non sollicité (dans les outils de diagnostic, toute vérification réseau n’a lieu qu’à l’initiative explicite de l’utilisateur ; voir la <a href="/privacy/">politique de confidentialité</a>).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+<tr><td>Applications et site</td><td>Aucun SDK tiers d’analyse, de publicité ou de pistage dans nos applications ni dans le code source de nos pages. Les pages sont en HTML statique.</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+<tr><td>Transport</td><td>Redirection de HTTP vers HTTPS (<code>301</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
+<tr><td>Transport</td><td>TLS 1.2 et TLS 1.3 acceptés.</td><td><span class="status s-ok">Actif</span></td></tr>
+<tr><td>Transport</td><td>HSTS : <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 jours, sans <code>preload</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
+<tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Actif</span></td></tr>
+<tr><td>DNS</td><td>DNSSEC : la zone est signée (DNSKEY publiée), mais aucun enregistrement DS n’est publié auprès du registre <code>.com</code> ; les résolveurs validants ne peuvent donc pas encore authentifier la chaîne.</td><td><span class="status s-part">Partiel</span></td></tr>
+<tr><td>E-mail</td><td>SPF : <code>v=spf1 include:_spf.protonmail.ch -all</code> (échec strict).</td><td><span class="status s-ok">Publié</span></td></tr>
+<tr><td>E-mail</td><td>DKIM : clé RSA publiée sur <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
+<tr><td>E-mail</td><td>DMARC : <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
+<tr><td>Vitrine open source</td><td>Les outils vitrines sont conçus sans dépendance externe à l’exécution (bibliothèque standard uniquement), avec tests automatisés, versionnement sémantique (SemVer) et contributions signées selon le Developer Certificate of Origin (DCO 1.1).</td><td><span class="status s-ok">Principe de conception</span></td></tr>
+</tbody>
+</table>
+<h3 id="fr-6"><span class="n">6.</span>Ce que nous n’affirmons pas</h3>
+<ul>
+<li>Aucun audit de sécurité ni aucune certification par un tiers indépendant n’est revendiqué pour ce site ou nos applications.</li>
+<li>Les vérifications statiques et les tests automatisés réduisent le risque ; ils ne prouvent pas l’absence de vulnérabilités.</li>
+<li>Une mesure marquée « partiel » n’est pas présentée comme complète tant que l’étape manquante n’est pas en place.</li>
+</ul>
+<h3 id="fr-transparency">Sécurité et transparence</h3>
+<p class="meta"><span><strong>Mise à jour :</strong> 30 décembre 2026</span></p>
+<p>Nous publions ce que nous testons, ce que nous corrigeons et ce qui reste ouvert. Le 30 décembre 2026, nous avons publié des versions renforcées de deux applications, après un <strong>audit interne par notre équipe Red Team</strong> et un contre-audit des correctifs. Il s’agit d’un audit interne, et non d’un audit indépendant réalisé par un tiers.</p>
+<h4>Notre processus</h4>
+<ol>
+<li><strong>Audit interne Red Team</strong> de la version publiée, avec des constats classés par gravité.</li>
+<li><strong>Correctifs</strong>, chacun appuyé par des tests de non-régression automatisés.</li>
+<li><strong>Contre-audit</strong> de la version corrigée avant publication.</li>
+<li><strong>Version signée</strong> : la liste d’empreintes <code>SHA256SUMS.txt</code> est signée avec une clé Ed25519 hors ligne.</li>
+<li><strong>Trace publique</strong> : notes de version, journal des modifications, politique de sécurité et un avis de sécurité GitHub par produit, sous forme de divulgation coordonnée. Les rapports d’audit détaillés et les preuves de concept restent privés.</li>
+<li><strong>Versions obsolètes</strong> : les versions les plus anciennes ont été retirées. VerifyNet v0.2.3 et Kimoop Lab v0.3.4 restent disponibles à titre d’archive et sont signalées comme remplacées.</li>
+</ol>
+<h4>Versions et avis de sécurité</h4>
+<table>
+<thead><tr><th>Produit</th><th>Version actuelle</th><th>Obsolètes</th><th>Avis</th></tr></thead>
+<tbody>
+<tr><td>VerifyNet (Windows et Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.4">v0.2.4</a></td><td>v0.1.0 à v0.2.3</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
+<tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.6">v0.3.6</a></td><td>v0.3.4 et versions antérieures</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
+</tbody>
+</table>
+<h4>Vérifier un téléchargement</h4>
+<p>Placez les fichiers, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> et <code>datacomsat-release-ed25519.pub.pem</code> dans un même dossier, puis exécutez :</p>
+<pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
 # attendu : Signature Verified Successfully
 sha256sum -c SHA256SUMS.txt</code></pre>
-  <p><strong>Clé publique de publication</strong> (Ed25519) :</p>
-  <pre><code>-----BEGIN PUBLIC KEY-----
+<p><strong>Clé publique de publication</strong> (Ed25519) :</p>
+<pre><code>-----BEGIN PUBLIC KEY-----
 MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 -----END PUBLIC KEY-----</code></pre>
-  <p>Empreinte (SHA-256 du fichier PEM) : <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
-  <h4>Notes</h4>
-  <ul>
-    <li>Un petit nombre de points de durcissement de faible gravité sont prévus pour la prochaine version.</li>
-    <li>Les binaires Windows ne sont pas encore signés Authenticode ; vérifiez-les avec le SHA-256 publié et la signature Ed25519.</li>
-  </ul>
-
-  <h3 id="fr-7"><span class="n">7.</span>Modifications</h3>
-  <p>Cette politique peut être mise à jour. La date de « Dernière mise à jour » change à chaque révision. Le champ <code>Expires</code> de <code>security.txt</code> est revu avant son expiration.</p>
-
-  <h3 id="fr-8"><span class="n">8.</span>Contact</h3>
-  <p>Signalements de sécurité : <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Autres questions : <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
-  <p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
+<p>Empreinte (SHA-256 du fichier PEM) : <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
+<h4>Notes</h4>
+<ul>
+<li>Un petit nombre de points de durcissement de faible gravité sont prévus pour la prochaine version.</li>
+<li>Les binaires Windows ne sont pas encore signés Authenticode ; vérifiez-les avec le SHA-256 publié et la signature Ed25519.</li>
+</ul>
+<h4>Gestion des vulnérabilités</h4>
+<ul>
+<li>Nous recevons les signalements de sécurité à <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>, en français ou en anglais.</li>
+<li>Nous accusons réception, évaluons la gravité et préparons une correction. Les délais de réponse ci-dessus sont des objectifs.</li>
+<li>Lorsqu’une correction est disponible, nous publions un avis qui indique les versions concernées, la version corrigée et ce que les utilisateurs doivent faire.</li>
+<li>Lorsque la réglementation applicable l’exige, nous signalons aux autorités compétentes les vulnérabilités activement exploitées et les incidents graves.</li>
+<li>Aucun logiciel n’est sans risque. Nos contrôles réduisent le risque sans prouver l’absence de vulnérabilité.</li>
+</ul>
+<h3 id="fr-7"><span class="n">7.</span>Modifications</h3>
+<p>Cette politique peut être mise à jour. La date de « Dernière mise à jour » change à chaque révision. Le champ <code>Expires</code> de <code>security.txt</code> est revu avant son expiration.</p>
+<h3 id="fr-8"><span class="n">8.</span>Contact</h3>
+<p>Signalements de sécurité : <strong>DATACOMSAT</strong> — <a href="mailto:security@datacomsat.com">security@datacomsat.com</a>. Autres questions : <a href="mailto:contact@datacomsat.com">contact@datacomsat.com</a>.</p>
+<p style="margin-top:18px">DATACOMSAT. All Rights Reserved.</p>
 </section>
-
 <ul class="backlinks">
-  <li><a href="/"><span class="en">← Home</span><span class="fr" lang="fr">← Accueil</span></a></li>
-  <li><a href="/privacy/"><span class="en">Privacy Policy →</span><span class="fr" lang="fr">Politique de confidentialité →</span></a></li>
-  <li><a href="/.well-known/security.txt"><code>/.well-known/security.txt</code> →</a></li>
+<li><a href="/"><span class="en">← Home</span><span class="fr" lang="fr">← Accueil</span></a></li>
+<li><a href="/privacy/"><span class="en">Privacy Policy →</span><span class="fr" lang="fr">Politique de confidentialité →</span></a></li>
+<li><a href="/.well-known/security.txt"><code>/.well-known/security.txt</code> →</a></li>
 </ul>
 </div>
 </div>
-
 </main>
-
 <footer>
-  <div class="wrap">
-    <nav class="flinks" aria-label="Footer / Pied de page">
-      <a href="/"><span class="en">Home</span><span class="fr" lang="fr">Accueil</span></a>
-      <a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
-      <a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
-      <a href="/.well-known/security.txt">security.txt</a>
-      <a href="https://github.com/DATACOMSAT" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/showcase/datacomsat" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://x.com/DATACOMSAT" rel="noopener noreferrer">X</a>
-    </nav>
-    <span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
-  </div>
-  </div>
-</footer>
+<div class="wrap">
+<nav aria-label="Footer / Pied de page" class="flinks">
+<a href="/"><span class="en">Home</span><span class="fr" lang="fr">Accueil</span></a>
+<a href="/security/"><span class="en">Security</span><span class="fr" lang="fr">Sécurité</span></a>
+<a href="/privacy/"><span class="en">Privacy</span><span class="fr" lang="fr">Confidentialité</span></a>
+<a href="/charter/"><span class="en">Charter</span><span class="fr" lang="fr">Charte</span></a>
+<a href="/approach/"><span class="en">Approach</span><span class="fr" lang="fr">Approche</span></a>
+<a href="/#institutions"><span class="en">Investors, governments &amp; partners</span><span class="fr" lang="fr">Investisseurs, gouvernements et partenaires</span></a>
+<a href="/legal/"><span class="en">Legal notice</span><span class="fr" lang="fr">Mentions légales</span></a>
+<a href="/.well-known/security.txt">security.txt</a>
+<a href="https://github.com/DATACOMSAT" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/showcase/datacomsat" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://x.com/DATACOMSAT" rel="noopener noreferrer">X</a>
+</nav>
+<span class="sig"><span>DATACOMSAT. All Rights Reserved.</span></span>
+</div>
 
+</footer>
 <script>
 (function(){
   var root = document.documentElement;
