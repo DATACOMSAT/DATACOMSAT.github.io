@@ -325,7 +325,7 @@
 <section class="lang en" id="en" lang="en">
   <div class="langtag">ENGLISH</div>
   <h2>Security Policy &amp; Coordinated Vulnerability Disclosure</h2>
-  <p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 27 December 2026</span></p>
+  <p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 30 December 2026</span></p>
 
   <div class="summary">
     <h2>In short</h2>
@@ -421,6 +421,43 @@
     <li>No independent third-party security audit or certification is claimed for this website or our applications.</li>
     <li>Static checks and automated tests reduce risk; they do not prove the absence of vulnerabilities.</li>
     <li>A control marked “partial” is not presented as complete until the missing step is in place.</li>
+  </ul>
+
+
+  <h3 id="en-transparency">Security &amp; transparency</h3>
+  <p class="meta"><span><strong>Updated:</strong> 30 December 2026</span></p>
+  <p>We publish what we test, what we fix and what remains open. On 30 December 2026 we released security-hardened versions of two applications after an <strong>internal red team audit</strong> and a counter-audit of the fixes. This is an internal audit, not an independent third-party audit.</p>
+  <h4>Our process</h4>
+  <ol>
+    <li><strong>Internal red team audit</strong> of the released build, on an isolated copy, with findings rated by severity.</li>
+    <li><strong>Fixes</strong> in the construction phase, each backed by automated regression tests.</li>
+    <li><strong>Counter-audit</strong> of the fixed build: every earlier finding is replayed, regressions are looked for, and file fingerprints and signatures are checked before and after.</li>
+    <li><strong>Signed release</strong>: the checksum list <code>SHA256SUMS.txt</code> is signed with an offline Ed25519 key.</li>
+    <li><strong>Public record</strong>: release notes, changelog, security policy and a GitHub security advisory per product, written as a coordinated disclosure. Detailed audit reports and proof-of-concept material stay private.</li>
+    <li><strong>Withdrawal</strong> of obsolete versions from public downloads.</li>
+  </ol>
+  <h4>Releases and advisories</h4>
+  <table>
+    <thead><tr><th>Product</th><th>Current release</th><th>Withdrawn</th><th>Advisory</th></tr></thead>
+    <tbody>
+      <tr><td>VerifyNet (Windows &amp; Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3">v0.2.3</a></td><td>v0.1.0 to v0.2.2</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
+      <tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4">v0.3.4</a></td><td>demo v0.3.1 and earlier builds</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
+    </tbody>
+  </table>
+  <h4>How to verify a download</h4>
+  <p>Download the files, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> and <code>datacomsat-release-ed25519.pub.pem</code> into one folder, then run:</p>
+  <pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
+# expected: Signature Verified Successfully
+sha256sum -c SHA256SUMS.txt</code></pre>
+  <p><strong>Release public key</strong> (Ed25519):</p>
+  <pre><code>-----BEGIN PUBLIC KEY-----
+MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
+-----END PUBLIC KEY-----</code></pre>
+  <p>Fingerprint (SHA-256 of the PEM file): <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
+  <h4>Known limitations</h4>
+  <ul>
+    <li><strong>VerifyNet v0.2.3:</strong> no Windows Authenticode signature yet (requires a commercial code-signing certificate); <code>style-src 'unsafe-inline'</code> kept in the dashboard CSP; no Control Flow Guard on the Windows binary (standard Go linker limitation); the one-time launch key is briefly visible on the browser launcher command line (low).</li>
+    <li><strong>Kimoop Lab v0.3.4:</strong> until a parent sets a PIN, the adult gate is a mental-arithmetic question, a comfort barrier rather than a security control (medium); Android Keystore storage deferred (low); the attempt lockout relies on the device clock (low); a pending pack import is not reset when leaving the adult gate (low).</li>
   </ul>
 
   <h3 id="en-7"><span class="n">7.</span>Changes</h3>
@@ -532,6 +569,43 @@
     <li>Aucun audit de sécurité ni aucune certification par un tiers indépendant n’est revendiqué pour ce site ou nos applications.</li>
     <li>Les vérifications statiques et les tests automatisés réduisent le risque ; ils ne prouvent pas l’absence de vulnérabilités.</li>
     <li>Une mesure marquée « partiel » n’est pas présentée comme complète tant que l’étape manquante n’est pas en place.</li>
+  </ul>
+
+
+  <h3 id="fr-transparency">Sécurité et transparence</h3>
+  <p class="meta"><span><strong>Mise à jour :</strong> 30 décembre 2026</span></p>
+  <p>Nous publions ce que nous testons, ce que nous corrigeons et ce qui reste ouvert. Le 30 décembre 2026, nous avons publié des versions renforcées de deux applications, après un <strong>audit interne par notre équipe Red Team</strong> et un contre-audit des correctifs. Il s’agit d’un audit interne, et non d’un audit indépendant réalisé par un tiers.</p>
+  <h4>Notre processus</h4>
+  <ol>
+    <li><strong>Audit interne Red Team</strong> de la version publiée, sur une copie isolée, avec des constats classés par gravité.</li>
+    <li><strong>Correctifs</strong> en phase de construction, chacun appuyé par des tests de non-régression automatisés.</li>
+    <li><strong>Contre-audit</strong> de la version corrigée : chaque constat antérieur est rejoué, les régressions sont recherchées, et les empreintes et signatures sont vérifiées avant et après.</li>
+    <li><strong>Version signée</strong> : la liste d’empreintes <code>SHA256SUMS.txt</code> est signée avec une clé Ed25519 hors ligne.</li>
+    <li><strong>Trace publique</strong> : notes de version, journal des modifications, politique de sécurité et un avis de sécurité GitHub par produit, sous forme de divulgation coordonnée. Les rapports d’audit détaillés et les preuves de concept restent privés.</li>
+    <li><strong>Retrait</strong> des versions obsolètes des téléchargements publics.</li>
+  </ol>
+  <h4>Versions et avis de sécurité</h4>
+  <table>
+    <thead><tr><th>Produit</th><th>Version actuelle</th><th>Retirées</th><th>Avis</th></tr></thead>
+    <tbody>
+      <tr><td>VerifyNet (Windows et Linux)</td><td><a href="https://github.com/DATACOMSAT/verifynet/releases/tag/v0.2.3">v0.2.3</a></td><td>v0.1.0 à v0.2.2</td><td><a href="https://github.com/DATACOMSAT/verifynet/security/advisories/GHSA-rq2x-j25w-c66w">GHSA-rq2x-j25w-c66w</a></td></tr>
+      <tr><td>Kimoop Lab (Android)</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4">v0.3.4</a></td><td>démo v0.3.1 et versions antérieures</td><td><a href="https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories/GHSA-rr4f-69wg-f7gj">GHSA-rr4f-69wg-f7gj</a></td></tr>
+    </tbody>
+  </table>
+  <h4>Vérifier un téléchargement</h4>
+  <p>Placez les fichiers, <code>SHA256SUMS.txt</code>, <code>SHA256SUMS.txt.sig</code> et <code>datacomsat-release-ed25519.pub.pem</code> dans un même dossier, puis exécutez :</p>
+  <pre><code>openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
+# attendu : Signature Verified Successfully
+sha256sum -c SHA256SUMS.txt</code></pre>
+  <p><strong>Clé publique de publication</strong> (Ed25519) :</p>
+  <pre><code>-----BEGIN PUBLIC KEY-----
+MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
+-----END PUBLIC KEY-----</code></pre>
+  <p>Empreinte (SHA-256 du fichier PEM) : <code>cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce</code></p>
+  <h4>Limites connues</h4>
+  <ul>
+    <li><strong>VerifyNet v0.2.3 :</strong> pas encore de signature Windows Authenticode (certificat commercial requis) ; <code>style-src 'unsafe-inline'</code> conservé dans la CSP du tableau de bord ; pas de Control Flow Guard sur le binaire Windows (limite du lieur Go standard) ; la clé de lancement à usage unique est brièvement visible dans la ligne de commande du lanceur du navigateur (faible).</li>
+    <li><strong>Kimoop Lab v0.3.4 :</strong> tant qu’un parent n’a pas défini de code, la porte adulte est un calcul mental, une barrière de confort et non un contrôle de sécurité (moyenne) ; stockage Android Keystore différé (faible) ; le blocage des tentatives dépend de l’horloge de l’appareil (faible) ; un import de pack en attente n’est pas réinitialisé à la sortie de la porte adulte (faible).</li>
   </ul>
 
   <h3 id="fr-7"><span class="n">7.</span>Modifications</h3>
