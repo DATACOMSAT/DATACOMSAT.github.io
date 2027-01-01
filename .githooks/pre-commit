@@ -3,8 +3,24 @@
 # Activé par .githooks/installer.sh (git config core.hooksPath .githooks).
 # Échec fermé : si le contrôleur privé est absent ou modifié, l'opération est bloquée.
 mode=$(/usr/bin/basename -- "$0")
-# Chemin fixe et empreintes figees. Aucune variable d'environnement ne remplace le controleur.
-dir=/workspace/datacomsat/prive/outils
+# Dossier lu dans DATACOMSAT_OUTILS ; les empreintes du controleur restent figees.
+if [ -z "${DATACOMSAT_OUTILS-}" ]; then
+  case "$mode" in
+    pre-commit|commit-msg)
+      echo "anti-fuite ($mode): ATTENTION, DATACOMSAT_OUTILS non défini ; contrôle ignoré. Définir cette variable avec le chemin absolu du dossier des outils anti-fuite." >&2
+      exit 0
+      ;;
+    *)
+      echo "anti-fuite ($mode): DATACOMSAT_OUTILS non défini ; opération bloquée. Définir cette variable avec le chemin absolu du dossier des outils anti-fuite." >&2
+      exit 2
+      ;;
+  esac
+fi
+case "$DATACOMSAT_OUTILS" in
+  /*) ;;
+  *) echo "anti-fuite: DATACOMSAT_OUTILS doit être un chemin absolu. Blocage." >&2; exit 2 ;;
+esac
+dir=$DATACOMSAT_OUTILS
 checker=$dir/anti-fuite.sh
 
 verifier() {

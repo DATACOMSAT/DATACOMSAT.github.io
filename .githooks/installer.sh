@@ -4,8 +4,16 @@
 set -eu
 unset CDPATH
 here=$(cd -- "$(dirname -- "$0")" && pwd -P)
-# Chemin fixe et empreintes figees. Aucune variable d'environnement ne remplace le controleur.
-dir=/workspace/datacomsat/prive/outils
+# Dossier lu dans DATACOMSAT_OUTILS ; les empreintes du controleur restent figees.
+if [ -z "${DATACOMSAT_OUTILS-}" ]; then
+  echo "installer.sh: DATACOMSAT_OUTILS non défini. Définir cette variable avec le chemin absolu du dossier des outils anti-fuite. Installation bloquée." >&2
+  exit 2
+fi
+case "$DATACOMSAT_OUTILS" in
+  /*) ;;
+  *) echo "anti-fuite: DATACOMSAT_OUTILS doit être un chemin absolu. Blocage." >&2; exit 2 ;;
+esac
+dir=$DATACOMSAT_OUTILS
 checker=$dir/anti-fuite.sh
 
 verifier() {
@@ -53,4 +61,4 @@ for h in pre-commit pre-push commit-msg; do
 done
 echo "Hooks versionnés activés : core.hooksPath=$(/usr/bin/git config core.hooksPath)"
 echo "Rappel : les hooks restent contournables (--no-verify). Avant toute publication, lancer :"
-echo "  /workspace/datacomsat/prive/outils/release-locale.sh $root"
+echo "  $dir/release-locale.sh $root"
