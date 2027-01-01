@@ -345,7 +345,7 @@ code{overflow-wrap:anywhere}
 <section class="lang en" id="en" lang="en">
 <div class="langtag">ENGLISH</div>
 <h2>Security Policy &amp; Coordinated Vulnerability Disclosure</h2>
-<p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 30 December 2026</span></p>
+<p class="meta"><span><strong>Publisher:</strong> DATACOMSAT</span><span><strong>Effective date:</strong> 27 December 2026</span><span><strong>Last updated:</strong> 1 January 2027</span></p>
 <div class="summary">
 <h2>In short</h2>
 <ul>
@@ -384,6 +384,9 @@ code{overflow-wrap:anywhere}
 </tbody>
 </table>
 <p>We credit reporters who wish to be credited.</p>
+<h4>Actively exploited vulnerabilities and the Cyber Resilience Act</h4>
+<p>No compliance with the Cyber Resilience Act (Regulation (EU) 2024/2847) is claimed; the notification of exploited vulnerabilities follows this security policy.</p>
+<p>Where the reporting obligations of that regulation apply to one of our products, the intended timeline for an actively exploited vulnerability, or a severe incident affecting the security of the product, is: an early warning within 24 hours, a notification within 72 hours, and a final report within 14 days after a corrective measure is available, to the designated CSIRT (in France, CERT-FR) and the ENISA single reporting platform. The 7-day and 90-day targets above remain those for researcher reports and for vulnerabilities that are not actively exploited.</p>
 <h3 id="en-3"><span class="n">3.</span>Scope</h3>
 <p><strong>In scope:</strong></p>
 <ul>
@@ -421,7 +424,7 @@ code{overflow-wrap:anywhere}
 <tr><td>Transport</td><td>TLS 1.2 and TLS 1.3 accepted.</td><td><span class="status s-ok">Active</span></td></tr>
 <tr><td>Transport</td><td>HSTS: <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 days, without <code>preload</code>).</td><td><span class="status s-ok">Active</span></td></tr>
 <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Active</span></td></tr>
-<tr><td>DNS</td><td>DNSSEC: the zone is signed (DNSKEY published), but no DS record is published at the <code>.com</code> registry, so validating resolvers cannot yet authenticate the chain.</td><td><span class="status s-part">Partial</span></td></tr>
+<tr><td>DNS</td><td>DNSSEC: the zone is signed (DNSKEY published) and a DS record is published at the <code>.com</code> registry. Checked on 1 January 2027: validating resolvers returned the authenticated-data flag (AD) for the DS, DNSKEY and SOA records of datacomsat.com.</td><td><span class="status s-ok">Active</span></td></tr>
 <tr><td>E-mail</td><td>SPF: <code>v=spf1 include:_spf.protonmail.ch -all</code> (strict fail).</td><td><span class="status s-ok">Published</span></td></tr>
 <tr><td>E-mail</td><td>DKIM: RSA key published on <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Published</span></td></tr>
 <tr><td>E-mail</td><td>DMARC: <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Published</span></td></tr>
@@ -487,7 +490,7 @@ MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 <section class="lang fr" id="fr" lang="fr">
 <div class="langtag">FRANÇAIS</div>
 <h2>Politique de sécurité et divulgation coordonnée des vulnérabilités</h2>
-<p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 30 décembre 2026</span></p>
+<p class="meta"><span><strong>Éditeur :</strong> DATACOMSAT</span><span><strong>Date d’effet :</strong> 27 décembre 2026</span><span><strong>Dernière mise à jour :</strong> 1er janvier 2027</span></p>
 <div class="summary">
 <h2>En bref</h2>
 <ul>
@@ -526,6 +529,9 @@ MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 </tbody>
 </table>
 <p>Nous créditons les personnes qui le souhaitent.</p>
+<h4>Vulnérabilités activement exploitées et Cyber Resilience Act</h4>
+<p>Aucune conformité au Cyber Resilience Act (règlement (UE) 2024/2847) n’est revendiquée ; la notification des vulnérabilités exploitées suit la présente politique de sécurité.</p>
+<p>Lorsque les obligations de notification de ce règlement s’appliquent à l’un de nos produits, le calendrier visé pour une vulnérabilité activement exploitée, ou pour un incident grave affectant la sécurité du produit, est le suivant : alerte précoce sous 24 heures, notification sous 72 heures, puis rapport final sous 14 jours après la mise à disposition d’une mesure corrective, auprès du CSIRT désigné (en France, le CERT-FR) et de la plateforme unique de signalement de l’ENISA. Les objectifs de 7 jours et de 90 jours ci-dessus restent ceux des signalements de chercheurs et des vulnérabilités qui ne sont pas activement exploitées.</p>
 <h3 id="fr-3"><span class="n">3.</span>Périmètre</h3>
 <p><strong>Dans le périmètre :</strong></p>
 <ul>
@@ -563,7 +569,7 @@ MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 <tr><td>Transport</td><td>TLS 1.2 et TLS 1.3 acceptés.</td><td><span class="status s-ok">Actif</span></td></tr>
 <tr><td>Transport</td><td>HSTS : <code>strict-transport-security: max-age=15552000; includeSubDomains</code> (180 jours, sans <code>preload</code>).</td><td><span class="status s-ok">Actif</span></td></tr>
 <tr><td>Transport</td><td><code>X-Content-Type-Options: nosniff</code>.</td><td><span class="status s-ok">Actif</span></td></tr>
-<tr><td>DNS</td><td>DNSSEC : la zone est signée (DNSKEY publiée), mais aucun enregistrement DS n’est publié auprès du registre <code>.com</code> ; les résolveurs validants ne peuvent donc pas encore authentifier la chaîne.</td><td><span class="status s-part">Partiel</span></td></tr>
+<tr><td>DNS</td><td>DNSSEC : la zone est signée (DNSKEY publiée) et un enregistrement DS est publié auprès du registre <code>.com</code>. Vérifié le 1er janvier 2027 : les résolveurs validants ont renvoyé le drapeau de données authentifiées (AD) pour les enregistrements DS, DNSKEY et SOA de datacomsat.com.</td><td><span class="status s-ok">Actif</span></td></tr>
 <tr><td>E-mail</td><td>SPF : <code>v=spf1 include:_spf.protonmail.ch -all</code> (échec strict).</td><td><span class="status s-ok">Publié</span></td></tr>
 <tr><td>E-mail</td><td>DKIM : clé RSA publiée sur <code>protonmail._domainkey</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
 <tr><td>E-mail</td><td>DMARC : <code>v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s</code>.</td><td><span class="status s-ok">Publié</span></td></tr>
@@ -577,7 +583,7 @@ MCowBQYDK2VwAyEAyFYmVdaoHgA+JLNB6o22HGfJ+9mR66hSXhzHVermwhE=
 <li>Une mesure marquée « partiel » n’est pas présentée comme complète tant que l’étape manquante n’est pas en place.</li>
 </ul>
 <h3 id="fr-transparency">Sécurité et transparence</h3>
-<p class="meta"><span><strong>Mise à jour :</strong> 30 décembre 2026</span></p>
+<p class="meta"><span><strong>Mise à jour :</strong> 1er janvier 2027</span></p>
 <p>Nous publions ce que nous testons, ce que nous corrigeons et ce qui reste ouvert. Le 30 décembre 2026, nous avons publié des versions renforcées de deux applications, après un <strong>audit interne par notre équipe Red Team</strong> et un contre-audit des correctifs. Il s’agit d’un audit interne, et non d’un audit indépendant réalisé par un tiers.</p>
 <h4>Notre processus</h4>
 <ol>
