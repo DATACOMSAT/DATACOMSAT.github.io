@@ -1,5 +1,4 @@
 # Security contact for datacomsat.com — RFC 9116
-# DATACOMSAT
 Contact: mailto:security@datacomsat.com
 Expires: 2027-12-27T23:59:59.000Z
 Preferred-Languages: fr, en

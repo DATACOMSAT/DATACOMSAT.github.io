@@ -1,5 +1,5 @@
 #!/bin/sh
-# DATACOMSAT — hook anti-fuite versionné (.githooks). DATACOMSAT — All Rights Reserved.
+# DATACOMSAT — hook anti-fuite versionné (.githooks).
 # Activé par .githooks/installer.sh (git config core.hooksPath .githooks).
 # Échec fermé : si le contrôleur privé est absent ou modifié, l'opération est bloquée.
 mode=$(/usr/bin/basename -- "$0")
